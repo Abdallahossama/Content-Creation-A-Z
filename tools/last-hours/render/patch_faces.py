@@ -19,6 +19,7 @@ def face_box(key, src):
         _FACE[key] = None if best is None else (best[0] / g.shape[1], best[1] / g.shape[0], (best[0] + best[2]) / g.shape[1], (best[1] + best[3]) / g.shape[0])
     return _FACE[key]
 def face_aim(src, key, z0, z1, c0, c1):
+    if key[0] in globals().get("NOFACE", ()): return c0, c1                                       # hand-framed photos
     fb = face_box(key, src)
     if not fb or (fb[1] + fb[3]) / 2 > 0.75 or not 0.08 < (fb[0] + fb[2]) / 2 < 0.92: return c0, c1     # ignore false hits at the bottom or the edges
     def inside(z, c):

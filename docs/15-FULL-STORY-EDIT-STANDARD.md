@@ -12,7 +12,8 @@ python tools/last-hours/render/patch_toon.py   render_<key>.py   # TOON poster/l
 python tools/last-hours/render/patch_audio.py  render_<key>.py   # gentle VO chain + music levels
 python tools/last-hours/render/patch_faces.py  render_<key>.py   # face guard on every Ken Burns photo
 python tools/last-hours/render/patch_caps.py   render_<key>.py   # caption style A
-# + swap the number fonts (COND -> Luckiest Guy) as in examples/.../29_dreamworks_revenge/render_dw29.py, final path -> F:/LastHours_exports
+python tools/last-hours/render/patch_numfonts.py render_<key>.py   # Luckiest Guy numbers, Montserrat small lines, master -> F:/LastHours_exports
+# one script per file chains all of it: examples/the-last-hours/31_cartoon_network/rebuild.sh
 render_<key>.py qa <times>   ->  fix  ->  render_<key>.py all 6  ->  preview (854p, 112-128k audio)  -> send to owner
 ```
 
@@ -45,3 +46,13 @@ render_<key>.py qa <times>   ->  fix  ->  render_<key>.py all 6  ->  preview (85
 ## Delivery
 - Preview ≤ 30 MB reaches the owner's phone; bigger only shows in the desktop app.
 - Re-uploads: owner drags the master into Studio; we fill details + schedule; ask before deleting the old video.
+
+## Working tips (Cartoon Network build, 29 Nov)
+- Word keys must match **whisper's spelling**: numbers come back as digits ("24", "$300", "82"), so key `(line, "24")`, not `"twenty|four"`. `render keys` lists MISSING cues.
+- Video clips as card backgrounds: extract `E##_zframe.png` and use the rid `"E##"` (P() skips the mp4 and finds the png).
+- `NMAP` on a US-wide view renders almost black: use a city clip + a `list` overlay instead.
+- `NOFACE = {"B24"}` in the shots file skips the face guard for a photo where it hits a false face; frame it by hand (`z`, `c0`).
+- Whisper adds ghost tails ("Thanks for watching!", "you") on some lines: cut them in vo_words.json.
+- Re-voicing ONE line: edit vo_tts.txt, delete `lines/l####.wav`, re-run vo_chatterbox.py, then `fix_one_line_times.py <line>` (re-times all lines from the silence gaps, whispers only that line) so hand-fixed captions survive.
+- Previews: the owner's phone only gets files ≤ 30 MB: also export `PHONE_*.mp4` (640 px, crf 30, maxrate 105k, 64k audio ≈ 26 MB for 22 min).
+- Logos for TV shows/networks: Commons `cslogo.py` + `csdl.py`; when a Commons SVG renders as a blank shape (Adult Swim, Netflix) draw the wordmark as a text sticker.
