@@ -8,7 +8,7 @@ P = sys.argv[1]; s = open(P, encoding="utf-8").read()
 def rep(a, b):
     global s
     assert s.count(a) == 1, (a[:60], s.count(a)); s = s.replace(a, b)
-rep("        put(a, t0, db, fade=2.5)\n", "        put(a, t0, db - (0 if t0 < 0.5 else 7), fade=2.5)                                         # owner 28 Nov: music 7 dB lower\n")
+rep("        put(a, t0, db, fade=2.5)\n", "        put(a, t0, db - (0 if t0 < 0.5 else 12), fade=2.5)                                         # owner 28 Nov: music 7 dB lower\n")
 rep("def audio():\n    sr = 48000; N = int(DUR * sr); vo = load(VOF);", '''def enhance_vo(src):
     out = B + "vo_enh.wav"
     if not os.path.exists(out) or os.path.getmtime(out) < os.path.getmtime(src):

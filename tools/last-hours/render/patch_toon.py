@@ -19,11 +19,14 @@ rep('def COUNTER(steps, sub, bg, red=False, size=420):',
 rep('def counter_frame(a, t, t0, t1):', '''_TOONC = {}
 def toon_frame(a, t, t0, t1):
     rid = a["rid"]
-    if rid not in _TOONC:
+    ck = (rid, bool(a["num"]))
+    if ck not in _TOONC:
         src = Image.open(P(rid)).convert("RGBA"); rgb = src.convert("RGB")
+        cut = src.split()[3].getextrema()[0] < 250                                # cut-out or logo: bright sky photo backdrop instead of a black blur
+        if cut: rgb = Image.open("D:/why habibi/_newchannel/_tools/toon_sky.jpg").convert("RGB")
         s_ = max(W / rgb.width, H / rgb.height) * 1.15; bg = rgb.resize((int(rgb.width * s_), int(rgb.height * s_)), Image.BICUBIC)
         bg = bg.crop(((bg.width - W) // 2, (bg.height - H) // 2, (bg.width - W) // 2 + W, (bg.height - H) // 2 + H)).filter(ImageFilter.GaussianBlur(28))
-        bg = ImageEnhance.Brightness(ImageEnhance.Color(bg).enhance(1.6)).enhance(0.45).convert("RGBA")
+        bg = ImageEnhance.Brightness(ImageEnhance.Color(bg).enhance(1.6)).enhance(0.8 if cut else 0.45).convert("RGBA")
         hmax = int(H * 0.78) if a["num"] else int(H * 0.82); s2 = min(hmax / src.height, (W * (0.46 if a["num"] else 0.8)) / src.width)
         card = src.resize((int(src.width * s2), int(src.height * s2)), Image.LANCZOS)
         if src.mode == "RGBA" and src.split()[3].getextrema()[0] < 250: m = card.split()[3]
@@ -31,8 +34,8 @@ def toon_frame(a, t, t0, t1):
             m = Image.new("L", card.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, card.width - 1, card.height - 1), 26, fill=255); card.putalpha(m)
         glow = Image.new("RGBA", (card.width + 160, card.height + 160), (255, 220, 140, 0)); gm = Image.new("L", glow.size, 0); gm.paste(m, (80, 80))
         glow.putalpha(gm.filter(ImageFilter.GaussianBlur(40)).point(lambda v: int(v * 0.75)))
-        _TOONC[rid] = (bg, card, glow)
-    bg, card, glow = _TOONC[rid]; u = clamp01((t - t0) / max(t1 - t0, 1e-6)); k = 1.0 + 0.06 * u
+        _TOONC[ck] = (bg, card, glow)
+    bg, card, glow = _TOONC[ck]; u = clamp01((t - t0) / max(t1 - t0, 1e-6)); k = 1.0 + 0.06 * u
     c = bg.resize((int(W * k), int(H * k)), Image.BILINEAR).crop((int(W * (k - 1) / 2), int(H * (k - 1) / 2), int(W * (k - 1) / 2) + W, int(H * (k - 1) / 2) + H))
     pop = min(1.0, (t - t0) / 0.32); sc = 0.82 + 0.18 * (1 - (1 - pop) ** 3) + 0.03 * u
     cd = card.resize((max(1, int(card.width * sc)), max(1, int(card.height * sc))), Image.BICUBIC)

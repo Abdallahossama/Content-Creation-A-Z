@@ -81,3 +81,12 @@ Shorts (teasers, after their long video, one a day, original clock time kept): G
 - "Voice sounds robotic": an exciter/treble boost on 24 kHz Chatterbox audio invents fake highs = metallic. Use the gentle chain only: `soxr 48k, highpass 70, -2 dB @250 Hz, +1.5 dB @3 kHz (wide), deesser 0.2, 2:1 compressor, limiter` (`_tools/patch_audio.py`).
 - "Hook music like a disco": no electronic/synth tracks in the hook (Darkling, Son Of A Rocket). Owner picked **Eternity** (calm) from 35 s A/B tests of the opening.
 - When taste is unclear, send short A/B clips of the opening instead of re-rendering whole videos.
+
+## 8. "Show the viewer what you are talking about" (owner, 29 Nov, DreamWorks re-cut)
+- Every film/studio named in the VO gets a `TOON` card at that word: the **film's title logo** (whole movie) or a **character cut-out + logo** combo (`X<name>_combo.png`), with the number beside it (green, red for losses).
+- Logos: Wikimedia **Commons** text logos (`tools/last-hours/thumbs/cslogo.py` search, `csdl.py` download at 1400 px). Found ~40 of 45 DreamWorks/Pixar/Disney titles; El Dorado, Flushed Away, Bee Movie, Monsters vs Aliens had none (keep the photo).
+- Sticker treatment: crop to letters, black logos -> white fill, 15 px dark outline; cut-outs/logos sit on a bright blurred **sky** (`render/toon_sky.jpg`) instead of a black blur.
+- Remove any text overlay (list, typecenter, under) on the same moment as a TOON card: no text over text.
+- Bug fixed: the TOON cache was keyed by image only, so a logo first shown full-width stayed full-width when reused with a number (overlap). Cache key = (image, has number).
+- Text logos of films with women characters are fine (title text only); never their posters.
+- Music: body beds now **12 dB** under the old level (owner: "make the music much lower"); hook keeps its level for ~20 s.
