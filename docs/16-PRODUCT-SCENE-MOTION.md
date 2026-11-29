@@ -21,6 +21,8 @@ He said the result was «عظيم».
 | Ending | When the next piece is another graphic, hold 0.3 s past the line and dissolve straight into it. **Never cut back to the face for a second in between**, and no transition whoosh there. |
 
 ## Hard rules (from his feedback the same day)
+0. **Scene ↔ face = HARD CUT** at a sentence boundary. A dissolve ghosts the graphics over his face and he sees it as a flicker. Between two graphics, dissolve is fine.
+0b. **Screen recordings: record WITHOUT their baked-in camera** (demo_kit `NOCAM=1 node record.mjs` → `rec_flat/`), so the full app incl. the sidebar shows. The scene does its own gentle zoom (≤1.12), right-anchored so the sidebar stays in frame. Window-to-window changes happen in place (blur out / blur in), never sliding sideways: a slide plus the recording's own pan read as left-right shaking.
 1. **No flicker.** The page dim must never drop between two highlights. Use `dim = max(envelopes)`, held up through gaps under 0.6 s. Each pop has its own element (two, alternating), and the outgoing one fades in 0.2 s, clipped to the window. Check: per-frame luminance with no single-frame spike (≥8 both sides).
 2. **Few, varied SFX.** One sound per real action (~12 in 14 s): swoosh (window in), click (real clicks only), whoosh (to the phone), bell (SMS), pop (e-mail / live), swoosh (window back). Never click+pop on the same beat, and no hover clicks.
 3. Light-mode screenshots only, and keep every number and label real. Placeholder customer names are generic («المجمع الطبي»).
