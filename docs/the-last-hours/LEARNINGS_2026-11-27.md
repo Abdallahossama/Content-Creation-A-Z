@@ -97,3 +97,9 @@ Shorts (teasers, after their long video, one a day, original clock time kept): G
 - Fix for every render: `tools/last-hours/render/patch_faces.py <render>`. Before each KB move it detects the largest face (OpenCV Haar, cached). If the face is not fully inside the window, above the caption band, at both the start and end of the move, the move is re-aimed at the face (~42% from the top). Faces in the bottom 25% or at the far edges are ignored (false hits).
 - Then list the changed shots and contact-sheet them (`render qa <times>`) before the full render. DreamWorks: 40 shots re-aimed (Katzenberg, Spielberg, Geffen, Allen, Lasseter, Seinfeld, Meledandri...).
 - Environment: opencv-python-headless **4.10.0.84** in venv-chatterbox; never let it upgrade numpy (Chatterbox needs numpy<2).
+
+## 10. Captions and number fonts (owner, 29 Nov)
+- Old captions (condensed font on a grey box) "look like the CapCut default". Research: Montserrat is the most used caption font (Submagic, 2M videos), white with a thick black outline and soft shadow, no box.
+- New: `tools/last-hours/render/patch_caps.py` style A = Montserrat ExtraBold 62, 7 px outline, blurred shadow, spoken word yellow, shrink to fit. Host-side captions Montserrat ExtraBold 70.
+- Big numbers on TOON/COUNTER cards: Luckiest Guy (thumbnail font) with 10 px outline; the small line under: Montserrat ExtraBold 44.
+- Show the owner 3 styles on real full-size frames (qa tiles are too small to judge text).
