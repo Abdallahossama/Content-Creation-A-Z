@@ -75,3 +75,9 @@ One long working day: Vice City finished, the Omar Qany "Full Story" format adop
 Sat 28 Nov Vice City · Wed 2 Dec DreamWorks · Sat 5 Dec Pixar · Wed 9 Dec Cartoon Network · Sat 12 Dec Göring · Wed 16 Dec Alcatraz 1946 · Sat 19 Dec Indianapolis · Wed 23 Dec Cole & Roe · Sat 26 Dec Flannan.
 
 Shorts (teasers, after their long video, one a day, original clock time kept): Göring 13-15 Dec · Alcatraz 1946 17-19 Dec · Indianapolis 20-23 Dec · Cole & Roe 24-27 Dec · Flannan 28 Dec. Cyclops Shorts 28-29 Nov unchanged. Lesson: when long videos move, move their teaser Shorts too (Studio > Content > Shorts).
+
+## 7. Audio (28-29 Nov owner feedback)
+- "Music too loud, voice low quality": hook track at the old level for the cold open only (~20 s, to `tl(3)`), then a new track; every other bed 7 dB lower (~-25 dB under the voice).
+- "Voice sounds robotic": an exciter/treble boost on 24 kHz Chatterbox audio invents fake highs = metallic. Use the gentle chain only: `soxr 48k, highpass 70, -2 dB @250 Hz, +1.5 dB @3 kHz (wide), deesser 0.2, 2:1 compressor, limiter` (`_tools/patch_audio.py`).
+- "Hook music like a disco": no electronic/synth tracks in the hook (Darkling, Son Of A Rocket). Owner picked **Eternity** (calm) from 35 s A/B tests of the opening.
+- When taste is unclear, send short A/B clips of the opening instead of re-rendering whole videos.
