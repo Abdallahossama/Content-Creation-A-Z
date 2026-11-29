@@ -91,3 +91,9 @@ Shorts (teasers, after their long video, one a day, original clock time kept): G
 - Text logos of films with women characters are fine (title text only); never their posters.
 - Music: body beds now **12 dB** under the old level (owner: "make the music much lower"); hook keeps its level for ~20 s.
 - UPDATE same day: owner prefers **full movie posters** over logos ("much better", "full image", not crops). Wikipedia posters are fair-use thumbnails (~380 px tall) and look blurry: use **IMP Awards** large posters (`tools/last-hours/thumbs/impget.sh`: `https://www.impawards.com/<year>/posters/<slug>[_verN]_xlg.jpg`, 1500 px). Several versions per film: pick the one **without women** (character posters of the male lead: Mr. Incredible, Megamind, Woody, Puss, Jack Frost, Mr. Wolf...). If the only good poster has a woman, paint her slot over with the poster's own background (Shrek cast poster: Fiona's slot). Films with no clean poster (Frozen, Little Mermaid, Beauty and the Beast, Madagascar, Sinbad) keep the title logo.
+
+## 9. Faces must be in the picture (owner, 29 Nov — "a mistake you made a lot")
+- Cover-fit Ken Burns keeps the photo centre, so on portraits the head falls off the top (Jerry Seinfeld cut at the chin).
+- Fix for every render: `tools/last-hours/render/patch_faces.py <render>`. Before each KB move it detects the largest face (OpenCV Haar, cached). If the face is not fully inside the window, above the caption band, at both the start and end of the move, the move is re-aimed at the face (~42% from the top). Faces in the bottom 25% or at the far edges are ignored (false hits).
+- Then list the changed shots and contact-sheet them (`render qa <times>`) before the full render. DreamWorks: 40 shots re-aimed (Katzenberg, Spielberg, Geffen, Allen, Lasseter, Seinfeld, Meledandri...).
+- Environment: opencv-python-headless **4.10.0.84** in venv-chatterbox; never let it upgrade numpy (Chatterbox needs numpy<2).
