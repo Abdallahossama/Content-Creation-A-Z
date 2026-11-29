@@ -1,6 +1,6 @@
-# 16 · Product scene motion (abdaal.dev style), approved 29 Nov 2026
+# 16 · 3D editing style: the DEFAULT for every reel (approved 29 Nov 2026)
 
-**Trigger phrase:** when the owner says **«اعمل مشهد عبدول»** or **«ستايل عبدول»**, or "product scene", "abdaal style" (or English: "make it like the Qyas scene"), use this doc. It applies to any reel part that shows a product, a system or app screens.
+**This is our house reel style, called "3D editing style".** Use it on EVERY reel by default, without being asked and without any trigger phrase. The owner said (29 Nov 2026): don't wait for me to ask, this is how all our reels look. Any part of a reel that shows a product, system, app, chat or numbers becomes a 3D scene like this. Never fall back to inset screens on paper.
 
 He approved this on the Qyas video (`02_videos/7th_video_qyas.mp4`, screens 0:11–0:25). It came from studying two @abdaal.dev Shorts frame by frame:
 - `youtube.com/shorts/TiL917TqRwg`: the app demo

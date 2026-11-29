@@ -76,5 +76,5 @@ breaks older projects, so tell the owner to delete them.
   of the same frames (`CTA_MOV`, `SFX_STEM`, `OUT` env vars on `capcut_build.py`; `NAME`, `CONTENT`, `COVER` on `capcut_create.py`).
 
 
-## Product screens → full-frame scene (29 Nov 2026)
-Any stretch that shows the product/system screens is now one full-frame abdaal-style scene, not inset boxes on paper. Recipe, rules and tools: `docs/16-PRODUCT-SCENE-MOTION.md`. Trigger phrase: «اعمل مشهد عبدول».
+## House style: 3D editing style (29 Nov 2026)
+Every reel uses the 3D editing style by default, without being asked: any stretch showing the product, system, app, chat or numbers is one full-frame 3D scene, never inset boxes on paper. Recipe, rules and tools: `docs/16-PRODUCT-SCENE-MOTION.md`.
