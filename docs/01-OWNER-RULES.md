@@ -40,3 +40,9 @@ Everything else: just do it and report the result. The owner wants finished resu
 - The repo/skill is updated by default with every such decision, without asking (owner's standing order).
 - **Colour (owner, 30 Oct):** the noir brand never recolours the video. B&W sources stay B&W; colour photos/footage keep their colour,
   slightly muted; EVERY frame gets the same film finish (the renderers' `grade_im` + `film()`: print curve, ~0.86 saturation, grain).
+
+## Edit rules added 28-29 Nov 2026 (see 15-FULL-STORY-EDIT-STANDARD.md)
+- **Faces in frame:** a photo of a person must show the face; run the face guard on every render ("a mistake you made a lot").
+- **Show what we talk about:** full, sharp posters for every film mentioned; no women on posters (pick another version / paint out / logo).
+- **Captions:** Montserrat ExtraBold + outline + shadow, yellow spoken word, no box. Numbers in Luckiest Guy.
+- **Audio:** no robotic "exciter" on the voice; calm short hook music; music low (beds -12 dB).

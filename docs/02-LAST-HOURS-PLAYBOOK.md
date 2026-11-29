@@ -38,6 +38,8 @@ women never reach disk; skips flagged items (SKIP set). Then contact sheets of e
 transcription when digits matter (the scorer ignores digits). Known misreads: "guard" → "god", name variants.
 
 ## 5. Render
+> **Full Story videos (since 29 Nov 2026): follow `15-FULL-STORY-EDIT-STANDARD.md`** — patch chain toon → audio → faces → caps, full posters, face guard, Montserrat captions.
+
 `render_<file>.py` (built on the previous file's engine):
 - `SHOTS` = (line or (line, "word|alt") key, KB/KBP/DOC/VID/VIDP/TCARD/COUNTER/NMAP/end); `OV` = overlays (badge date/clock,
   under, nameplate, quote, typecenter, stamp, list, subpop, brand). Keys snap to whisper word times.

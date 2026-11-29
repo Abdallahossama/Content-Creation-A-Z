@@ -13,6 +13,7 @@ what the owner approved, what they rejected, what the numbers said, and the exac
 2. `docs/01-OWNER-RULES.md`: the hard rules. They override every default you have.
 3. The playbook for the job:
    - a Last Hours long video, Shorts, packaging or upload → `docs/02-LAST-HOURS-PLAYBOOK.md`
+   - a "Full Story" video (studios, companies, biographies; Omar Qany vibe): EDIT STANDARD → `docs/15-FULL-STORY-EDIT-STANDARD.md` (posters, faces, captions, fonts, audio — approved 29 Nov 2026)
    - anything in YouTube Studio (upload, schedule, A/B, comments, related video) → `docs/03-YOUTUBE-STUDIO-PLAYBOOK.md`
    - "why is this video not growing / what should we make" → `docs/04-GROWTH-AND-ANALYTICS.md`
    - brand, persona, calls to action, likes/subscriber conversion (The File Keeper) → `docs/09-BRANDING-AND-CONVERSION.md`
