@@ -18,6 +18,7 @@ what the owner approved, what they rejected, what the numbers said, and the exac
    - "why is this video not growing / what should we make" → `docs/04-GROWTH-AND-ANALYTICS.md`
    - brand, persona, calls to action, likes/subscriber conversion (The File Keeper) → `docs/09-BRANDING-AND-CONVERSION.md`
    - the on-camera Arabic PERSONAL BRAND (codebyabdullah: weekly viral/value/convert Shorts, LinkedIn, reel editing) → `docs/10-PERSONAL-BRAND-PLAYBOOK.md` + `skills/brand-funnel-shorts/`
+   - PRODUCT / APP SCREENS inside a reel («اعمل مشهد عبدول», abdaal-style scene: browser + phone mockups, pop-out highlights, chips) → `docs/16-PRODUCT-SCENE-MOTION.md` (approved 29 Nov 2026)
    - EDITING a raw talking-head reel (retakes, tight cuts, clean voice, shot-match, pop-ups, CapCut project) → `docs/13-TALKING-HEAD-REEL-EDIT.md` (approved recipe, 18 Nov 2026)
    - third-party video tools (claude-shorts, ffmpeg-skill, OpenMontage, VibeVoice) in `third_party/` → `docs/11-THIRD-PARTY-TOOLS.md`
    - second channel (replaces Ask Habibi): niche research, top-5, launch plan → `docs/12-SECOND-CHANNEL-PLAN.md`

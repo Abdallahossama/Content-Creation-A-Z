@@ -74,3 +74,7 @@ breaks older projects, so tell the owner to delete them.
   transparent background override, `render(t)` per frame, `Page.captureScreenshot` → PNG sequence (198 frames in about 1 min).
   The compositor overlays the sequence directly (`CTA=a|b node comp2.js out.mp4`); CapCut gets a ProRes 4444 alpha `.mov`
   of the same frames (`CTA_MOV`, `SFX_STEM`, `OUT` env vars on `capcut_build.py`; `NAME`, `CONTENT`, `COVER` on `capcut_create.py`).
+
+
+## Product screens → full-frame scene (29 Nov 2026)
+Any stretch that shows the product/system screens is now one full-frame abdaal-style scene, not inset boxes on paper. Recipe, rules and tools: `docs/16-PRODUCT-SCENE-MOTION.md`. Trigger phrase: «اعمل مشهد عبدول».
