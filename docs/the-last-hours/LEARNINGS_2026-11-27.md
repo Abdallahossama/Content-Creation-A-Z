@@ -103,3 +103,14 @@ Shorts (teasers, after their long video, one a day, original clock time kept): G
 - New: `tools/last-hours/render/patch_caps.py` style A = Montserrat ExtraBold 62, 7 px outline, blurred shadow, spoken word yellow, shrink to fit. Host-side captions Montserrat ExtraBold 70.
 - Big numbers on TOON/COUNTER cards: Luckiest Guy (thumbnail font) with 10 px outline; the small line under: Montserrat ExtraBold 44.
 - Show the owner 3 styles on real full-size frames (qa tiles are too small to judge text).
+
+## 11. Channel review + Vice City fix (1 Dec 2026)
+- 28 days: 3.8K views, 153 h, +13 subs (19), CTR 2.9%, avg view 3:55 (43%). Suggested 60%, Browse 33%, Search 3%. 98% new viewers.
+- Vice City CTR 1.5% (2,054 impressions). Its first A/B test used 3 near-identical GTA-art thumbnails (text swap only): useless.
+  RULE: every Test & Compare variant must be a DIFFERENT concept (different art/face/background), not a text swap.
+  Test 2 live: A GTA poster (control) / B noir "VICE CITY WAS REAL." / C noir shocked Noah "621 MURDERS. ONE YEAR."
+- Shorts work again (EgyptAir 83% viewed, Cyclops 95%): 3 teaser Shorts per long file stays the standard.
+  Vice City teasers via teasers_more.py vice28 (captions now Montserrat ExtraBold via NEWCAPS), CTA voiced with cta_teasers.py,
+  picked with pick_teasers.py (needs `uv run --with faster-whisper`; venv-chatterbox has no faster_whisper).
+- render_vice28.py imports mshorts from 02_halloween/ (folder was emptied by a cleanup): restored from examples/the-last-hours/02_halloween/mshorts.py.
+- Studio's own "Create Short" suggests clips too, but it crops the 16:9 frame; our vertical teasers are better.

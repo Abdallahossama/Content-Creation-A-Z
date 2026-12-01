@@ -54,6 +54,10 @@ FILES = {
    "T2_whose_aircraft": dict(a=(17, 0), b=(20, 0), hook=("WHOSE", "AIRCRAFT?"), sub="NATO NEVER SAID  \u00b7  20 OCT 2011"),
    "T3_the_grenade": dict(a=(29, 0), b=(33, 0), hook=("IT BOUNCED", "BACK"), sub="SIRTE  \u00b7  THE DRAINAGE PIPES  \u00b7  20 OCT 2011"),
    "T4_king_of_kings": dict(a=(24, 0), b=(27, 0), hook=("KING OF", "KINGS"), sub="200 AFRICAN KINGS  \u00b7  28 AUG 2008")}),
+ "vice28": dict(dir="28_vice_city_real", mod="render_vice28", title=("621 Murders. $5 Billion in Cash.", "Miami Was the Real Vice City."), teasers={
+   "T1_five_billion": dict(a=(43, 0), b=(49, 0), hook=("$5 BILLION", "TOO MUCH CASH"), sub="FEDERAL RESERVE  ·  MIAMI BRANCH  ·  1978-79"),
+   "T2_one_arm": dict(a=(182, 0), b=(192, 0), hook=("ONE ARM.", "ONE SHOTGUN."), sub="FBI MIAMI SHOOTOUT  ·  FRI 11 APR 1986  ·  9:35 AM"),
+   "T3_vice_city": dict(a=(212, 0), b=(219, 0), hook=("VICE CITY", "WAS REAL"), sub="GTA VICE CITY  ·  OCT 2002  ·  SET IN MIAMI, 1986")}),
 }
 KEY = sys.argv[2] if len(sys.argv) > 2 else "khuld"; F = FILES[KEY]
 sys.path.insert(0, NC + F["dir"]); R = importlib.import_module(F["mod"])
@@ -63,6 +67,7 @@ if hasattr(R, "NO_BOTTOM"): R.NO_BOTTOM = True
 if hasattr(R, "OV"): R.OV[:] = [(ln, off, "none" if k == "hookleft" else k, a) for ln, off, k, a in R.OV]   # the teaser's own hook replaces the frame-1 blocks (cut off in 9:16)
 LE = R.LE if hasattr(R, "LE") else [T[i] + R.DURS.get(i, 0) for i in range(len(T))]   # Franklin: line end = start + spoken length
 VW, VH = 1080, 1920
+MONT = "F:/thumbkit/fonts/Montserrat-ExtraBold.ttf"; NEWCAPS = {"vice28"}      # 29 Nov caption style (docs/15)
 FIT_KINDS = {"tcard", "coldopen"}                          # shots with left-aligned date text: never centre-crop them
 TZ =NC + F["dir"] + "/teasers/"; os.makedirs(TZ + "build", exist_ok=True)
 CTA_WAV = NC + f"_cta/cta_t_{KEY}.wav"
@@ -114,7 +119,7 @@ def vframe(name, t):
         tt = cfg["a"] + t
         for s0, s1, txt in CAPS[name]:
             if s0 <= tt < s1:
-                d.text((VW / 2, 1540), txt, font=L.font(COND, fit(txt, COND, 92 if len(txt) < 20 else 78, 1000)), fill=BONE, anchor="mm", stroke_width=8, stroke_fill=(8, 8, 8)); break
+                cf = MONT if KEY in NEWCAPS else COND; d.text((VW / 2, 1540), txt, font=L.font(cf, fit(txt, cf, (80 if len(txt) < 20 else 68) if cf == MONT else (92 if len(txt) < 20 else 78), 1000)), fill=BONE, anchor="mm", stroke_width=8, stroke_fill=(8, 8, 8)); break
         L.text(c, "the LAST HOURS", VW / 2, 1830, 40, STEEL, COND)
     else:
         te = t - dur; u = ease(te / 0.4)

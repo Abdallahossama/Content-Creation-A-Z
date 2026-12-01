@@ -17,7 +17,8 @@ LINES = {"khuld": "The full file: Saddam Hussein called a meeting. Sixty-six nam
          "cyclops": "The full file: three hundred and six men vanished at sea. Their last message was about coal. Link below.",
          "indy": "The full file: nobody reported the USS Indianapolis missing for four days. Link below.",
          "coleroe": "The full file: counted at one o'clock. Gone from Alcatraz at one-thirty. Never found. Link below.",
-         "gaddafi17": "The full file: Gaddafi's last convoy left at eight a.m. By eleven he was captured. Link below."}
+         "gaddafi17": "The full file: Gaddafi's last convoy left at eight a.m. By eleven he was captured. Link below.",
+         "vice28": "The full file: six hundred twenty-one murders. Five billion dollars in cash. Miami was the real Vice City. Link below."}
 import sys
 if len(sys.argv) > 1: LINES = {k: v for k, v in LINES.items() if k in sys.argv[1:]}     # only the keys named: cta_teasers.py goering
 m = ChatterboxTurboTTS.from_pretrained(device="cpu"); m.prepare_conditionals("E:/AskHabibiAI/voice/ref_s01_12s.wav"); sr = m.sr
