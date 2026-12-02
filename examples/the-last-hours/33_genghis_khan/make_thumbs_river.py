@@ -28,14 +28,14 @@ def shocked():
 shocked()
 def river(c,seed):
     w=ImageEnhance.Contrast(Image.open("w16b.png").convert("L")).enhance(1.5); a=np.asarray(w).astype(float); lo,hi=np.percentile(a,4),np.percentile(a,98); a=np.clip((a-lo)/(hi-lo),0,1); hh,ww=a.shape
-    top=398; yy,xx=np.mgrid[0:H,0:W].astype(float); d=np.clip((yy-top)/(H-top),.004,1); z=.30/(d+.12)
+    top=285; yy,xx=np.mgrid[0:H,0:W].astype(float); d=np.clip((yy-top)/(H-top),.004,1); z=.30/(d+.12)
     u=((xx-640)*z*1.35+ww/2+60*np.sin(z*3))%(2*ww); u=np.where(u>=ww,2*ww-1-u,u); v=(z*620)%(2*hh); v=np.where(v>=hh,2*hh-1-v,v)
     t=a[np.clip(v,0,hh-1).astype(int),np.clip(u,0,ww-1).astype(int)]; t=np.asarray(Image.fromarray((t*255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.1))).astype(float)/255
-    t3=t[...,None]; dark=np.array([48,0,4.]); mid=np.array([146,2,10.]); brt=np.array([232,48,42.]); col=np.where(t3<.5,dark+(mid-dark)*t3*2,mid+(brt-mid)*(t3-.5)*2*.8)
+    t3=t[...,None]; dark=np.array([48,0,4.]); mid=np.array([168,3,12.]); brt=np.array([245,55,48.]); col=np.where(t3<.5,dark+(mid-dark)*t3*2,mid+(brt-mid)*(t3-.5)*2*.8)
     g=np.exp(-((xx-640)/(260+380*d))**2)*(1-d)**1.4; col=col+np.array([255,130,40])*(g*(.35+.5*t))[...,None]*.7; col*=(1.05-.25*d)[...,None]
     edge=top+7*np.sin(xx/64)+4*np.sin(xx/19); m=np.clip((yy-edge)/12,0,1); im=Image.fromarray(np.clip(col,0,255).astype(np.uint8)); im.putalpha(Image.fromarray((m*255).astype(np.uint8))); c.alpha_composite(im)
 def skyline(c,seed):
-    S=2; L=Image.new("RGBA",(W*S,H*S),(0,0,0,0)); d=ImageDraw.Draw(L); random.seed(seed); col=(28,8,8,255); y0=425
+    S=2; L=Image.new("RGBA",(W*S,H*S),(0,0,0,0)); d=ImageDraw.Draw(L); random.seed(seed); col=(28,8,8,255); y0=310
     for x,w,h in [(i,random.randint(34,80),random.randint(40,95)) for i in range(370,1280,44)]:
         d.rectangle([x*S,(y0-h)*S,(x+w)*S,y0*S],fill=col)
         if random.random()<.4: d.pieslice([x*S,(y0-h-w*.55)*S,(x+w)*S,(y0-h+w*.55)*S],180,360,fill=col)
@@ -55,7 +55,6 @@ def bigwords(c,a,b):
         if w<1150: break
         sz-=3
     x=(W-w)/2
-    for t,col in ((a+" ",(255,255,255)),(b,(255,40,40))): d.text((x,648),t,font=f,fill=col,anchor="lm",stroke_width=13,stroke_fill=(10,2,4)); x+=f.getlength(t)
+    for t,col in ((a+" ",(255,255,255)),(b,(255,40,40))): d.text((x,655),t,font=f,fill=col,anchor="lm",stroke_width=13,stroke_fill=(10,2,4)); x+=f.getlength(t)
 c=O3.city_sky(R+"media/G5.jpg",(40,5,10),(240,110,30),horizon=.62,fy=.75,stars=False,seed=93,bright=.6); O3.explosion(c,93,big=600); skyline(c,3)
-put(c,"khan3",640,205,10,sat=1.0,con=1.05,bri=1.0,lo=20); put(c,"riders",375,1065,180,sat=1.1,con=1.15,lo=60)
-river(c,5); O.noah(c,"scared_full",610); badge(c,812,-12); bigwords(c,"RIVER OF","BLOOD"); p=OUT+"GK6_RIVER.jpg"; O.save(c,p); print(p)
+river(c,5); put(c,"khan3",640,196,96,sat=1.0,con=1.05,bri=1.0,lo=20); put(c,"riders_fade2",372,1078,186,sat=1.1,con=1.15,lo=8); O.noah(c,"scared_full",575); badge(c,812,-12); bigwords(c,"RIVER OF","BLOOD"); p=OUT+"GK9_RIVER.jpg"; O.save(c,p); print(p)
