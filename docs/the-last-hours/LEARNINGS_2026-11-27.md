@@ -114,3 +114,27 @@ Shorts (teasers, after their long video, one a day, original clock time kept): G
   picked with pick_teasers.py (needs `uv run --with faster-whisper`; venv-chatterbox has no faster_whisper).
 - render_vice28.py imports mshorts from 02_halloween/ (folder was emptied by a cleanup): restored from examples/the-last-hours/02_halloween/mshorts.py.
 - Studio's own "Create Short" suggests clips too, but it crops the 16:9 frame; our vertical teasers are better.
+
+## 12. First FUNNY-DOCUMENTARY file: #32 Prohibition (2 Dec 2026)
+Owner: "videos like El Da7ee7, ~30 min, funny documentary, not the Last Hours doc style; write the script and make it with the new Noah style".
+Analysis: docs/the-last-hours/research/DAHEEH_FORMAT_ANALYSIS_2026-12-02.md. Example files: examples/the-last-hours/32_prohibition/.
+Script devices used (keep for every funny file):
+- Cold-open SKETCH at a clock time ("Friday, Jan 16 1920, 11:59 PM, a bar in New York...") ending on a one-line spoiler.
+- Fixed greeting: "Hey friends. I'm Noah, the File Keeper. And welcome to a new file."
+- ONE everyday analogy for the whole topic in the first 2 min (office bans coffee -> Dave from IT sells espresso), then
+  "That's X. No exaggeration." Call the analogy back in the lessons.
+- Heckler lines ("Now somebody in the comments is typing: Noah, ...") on HOST cutaways (captions sit beside Noah).
+- Running gags (Volstead's mustache, Dave from IT, "do your taxes"), US pop-culture comparisons (Amazon Prime, Starbucks, Fast & Furious).
+- A "you and me" walk-through sketch mid-video (a night in a speakeasy, 1926).
+- 4-reason recap, then a serious close with a one-line thesis ("You can ban a drink. You can't ban being thirsty."), then lessons as jokes.
+- Noah used far more than the doc rule (~1 cutaway per 30-60 s) because the format is host-led; corner POPS on punchlines.
+- Every joke sits on a VERIFIED fact; hedge disputed ones in the line itself ("legend says", "by some estimates", "he liked to say").
+Production notes:
+- Music: 1920s ragtime/jazz beds (Maple Leaf Rag, Frogs Legs Rag, Hyperfun, Sneaky Snitch, Hep Cats, Thinking Music; Kevin MacLeod CC BY),
+  calm Eternity hook kept for the first ~45 s.
+- COUNTER/TCARD/midask backgrounds cannot be mp4: extract `E##_zframe.png` for EVERY clip right after download.
+- Portrait photos (Billy Sunday) crop the face in a 16:9 Ken Burns: use TOON(rid) (whole photo card) instead.
+- C: drive FULL (0 GB) made Chatterbox segfault while loading (commit/pagefile). Fix: delete caches we created (the 1.4 GB
+  faster-whisper-medium multilingual model), keep uv caches on E: (UV_CACHE_DIR=E:/AskHabibiAI/uv-cache). Check C: before VO.
+- Commons rate-limits (429) heavy batches: images took ~1 h; run Pexels videos in a parallel script (separate tmp name).
+- Thumbnails: Full Story look with REAL men cut out with rembg (u2net) and warm-toned, "THE FULL | PROHIBITION | STORY" wordmark.
