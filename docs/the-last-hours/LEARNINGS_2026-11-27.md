@@ -143,3 +143,4 @@ Production notes:
 - Thumbnail: one face everybody knows, huge (Capone), US flag on US topics, fireball + Noah centred, a real photo prop, small stamp. No row of obscure faces, no cartoon ban icon.
 - Music: louder than the 12 dB cut and chosen per scene (mob/noir jazz for Capone's rise). Film themes are never used.
 - Voice: whole multi-sentence lines sound robotic: generate per 1-2 sentences, several takes, pick by pitch movement + pace.
+- Thumbnail cut-outs: never paste a feathered photo box; merge two rembg masks (isnet = objects, u2net_human_seg = people), keep clear of Noah's hat, use the complete-hat pose (master); the shock drawings have a cropped brim.
