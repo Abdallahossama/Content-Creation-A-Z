@@ -138,3 +138,8 @@ Production notes:
   faster-whisper-medium multilingual model), keep uv caches on E: (UV_CACHE_DIR=E:/AskHabibiAI/uv-cache). Check C: before VO.
 - Commons rate-limits (429) heavy batches: images took ~1 h; run Pexels videos in a parallel script (separate tmp name).
 - Thumbnails: Full Story look with REAL men cut out with rembg (u2net) and warm-toned, "THE FULL | PROHIBITION | STORY" wordmark.
+
+### 12b. Owner notes on #32 v1 (2 Dec)
+- Thumbnail: one face everybody knows, huge (Capone), US flag on US topics, fireball + Noah centred, a real photo prop, small stamp. No row of obscure faces, no cartoon ban icon.
+- Music: louder than the 12 dB cut and chosen per scene (mob/noir jazz for Capone's rise). Film themes are never used.
+- Voice: whole multi-sentence lines sound robotic: generate per 1-2 sentences, several takes, pick by pitch movement + pace.
