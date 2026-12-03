@@ -151,3 +151,7 @@ Production notes:
 - Check EVERY archive photo for a cut-off face or a mismatch with the words, not a sample.
 - Render two segments at a time, then audio, then final. Verify duration, black/frozen parts, loudness, contact sheet.
 - After any voice change: regenerate chapters and rebuild the music credits from the cue list.
+
+## 12d. Genghis voice (4 Dec 2026)
+- Respell foreign names for the voice only (vo_tts.txt from prep.py); captions keep vo_lines.txt spellings.
+- 208 lines = ~7 h on CPU; retake doubtful lines with fix_takes + fix_pick (compare to vo_lines). Whisper with a name prompt can invent tails ("see you next time"): recheck unprompted before retaking.
