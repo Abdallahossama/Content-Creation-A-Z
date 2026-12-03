@@ -1,5 +1,5 @@
 ROOT = "D:/why habibi/_newchannel/32_prohibition/"
-VO = "pr_vo_chatterbox.wav"
+VO = "pr_vo_v2.wav"
 ENDL = 200
 SHOTS = ROOT + "shots_pr.py"
 DOCS = ()
@@ -21,14 +21,36 @@ def DT(rid):
 LIFT = {}
 CAPFIX = {"Vulstead": "Volstead", "Volsted": "Volstead", "Capoen": "Capone", "Toreo": "Torrio", "Torio": "Torrio", "Cassidy": "Cassiday",
           "McGillicutty": "McGillicuddy", "Kombucha": "kombucha"}
-MUSIC = '''    music("Eternity.mp3", 0.0, tl(6), -12); music("Maple Leaf Rag.mp3", tl(6), tl(17), -21)
-    music("Thinking Music.mp3", tl(17), tl(25), -19); music("Sneaky Snitch.mp3", tl(25), tl(41), -19); music("Hyperfun.mp3", tl(41), tl(51), -22)
-    music("Monkeys Spinning Monkeys.mp3", tl(51), tl(64), -20); music("Hep Cats.mp3", tl(64), tl(76), -19); music("Frogs Legs Rag.mp3", tl(76), tl(84), -22)
-    music("Investigations.mp3", tl(84), tl(100), -19); music("Spy Glass.mp3", tl(100), tl(110), -19); music("Overcast.mp3", tl(110), tl(115), -19)
-    music("Lobby Time.mp3", tl(115), tl(118), -19); music("Deadly Roulette.mp3", tl(118), tl(136), -19); music("Industrial Cinematic.mp3", tl(136), tl(145), -18)
-    music("Sneaky Snitch.mp3", tl(145), tl(162), -19); music("Overcast.mp3", tl(162), tl(172), -19); music("Maple Leaf Rag.mp3", tl(172), tl(181), -22)
-    music("Thinking Music.mp3", tl(181), tl(188), -19); music("Wallpaper.mp3", tl(188), tl(195), -19); music("Lobby Time.mp3", tl(195), tl(200), -19)
-    music("Promises to Keep.mp3", tl(200), DUR, -17)
+MUSIC = '''    music("Eternity.mp3", 0.0, tl(6), -12)
+    music("Maple Leaf Rag.mp3", tl(6), tl(17), -22)
+    music("Sidewalk Shade.mp3", tl(17), tl(25), -21)
+    music("Sneaky Snitch.mp3", tl(25), tl(41), -21)
+    music("Hyperfun.mp3", tl(41), tl(51), -23)
+    music("Monkeys Spinning Monkeys.mp3", tl(51), tl(64), -23)
+    music("Spy Glass.mp3", tl(64), tl(76), -20)
+    music("Hot Swing.mp3", tl(76), tl(82), -22)
+    music("Private Eye.mp3", tl(82), tl(84), -20)
+    music("Covert Affair.mp3", tl(84), tl(93), -20)
+    music("DarxieLand.mp3", tl(93), tl(100), -23)
+    music("Investigations.mp3", tl(100), tl(105), -21)
+    music("DarxieLand.mp3", tl(105), tl(110), -23)
+    music("Overcast.mp3", tl(110), tl(115), -22)
+    music("Lobby Time.mp3", tl(115), tl(118), -21)
+    music("Deadly Roulette.mp3", tl(118), tl(125), -20)
+    music("Covert Affair.mp3", tl(125), tl(127), -20)
+    music("Night on the Docks - Trumpet.mp3", tl(127), tl(136), -18)
+    music("Private Eye.mp3", tl(136), tl(138), -19)
+    music("Night on the Docks - Sax.mp3", tl(138), tl(145), -20)
+    music("Private Eye.mp3", tl(145), tl(149), -20)
+    music("Sneaky Snitch.mp3", tl(149), tl(155), -21)
+    music("Deadly Roulette.mp3", tl(155), tl(159), -19)
+    music("Night on the Docks - Sax.mp3", tl(159), tl(162), -20)
+    music("Overcast.mp3", tl(162), tl(172), -21)
+    music("Hot Swing.mp3", tl(172), tl(181), -22)
+    music("Thinking Music.mp3", tl(181), tl(188), -21)
+    music("Wallpaper.mp3", tl(188), tl(195), -21)
+    music("Lobby Time.mp3", tl(195), tl(200), -21)
+    music("Promises to Keep.mp3", tl(200), DUR, -19)
 '''
 EV = [(2, 0.0, "hit_big_cinematic_impact", -16), (5, "spoiler", "hit_short_bass", -18), (16, "machine", "hit_short_bass", -18), (40, 0.0, "hit_big_cinematic_impact", -16),
       (46, "half", "hit_short_bass", -18), (49, 0.0, "hit_big_cinematic_impact", -16), (63, "recipe", "hit_short_bass", -18), (69, "32", "hit_short_bass", -18),

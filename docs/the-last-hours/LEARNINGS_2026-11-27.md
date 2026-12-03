@@ -144,3 +144,10 @@ Production notes:
 - Music: louder than the 12 dB cut and chosen per scene (mob/noir jazz for Capone's rise). Film themes are never used.
 - Voice: whole multi-sentence lines sound robotic: generate per 1-2 sentences, several takes, pick by pitch movement + pace.
 - Thumbnail cut-outs: never paste a feathered photo box; merge two rembg masks (isnet = objects, u2net_human_seg = people), keep clear of Noah's hat, use the complete-hat pose (master); the shock drawings have a cropped brim.
+
+## 12c. Prohibition v2 final (3 Dec 2026)
+- Voice v2 (1-2 sentence chunks, best of 2-4 takes, approved "much better"); re-check every doubtful line against the script before rendering.
+- Music: 29 scene-matched cues, 12 dB quiet offset removed; slow trumpet under "runs Chicago like a CEO".
+- Check EVERY archive photo for a cut-off face or a mismatch with the words, not a sample.
+- Render two segments at a time, then audio, then final. Verify duration, black/frozen parts, loudness, contact sheet.
+- After any voice change: regenerate chapters and rebuild the music credits from the cue list.

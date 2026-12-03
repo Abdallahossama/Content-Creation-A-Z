@@ -6,11 +6,9 @@ Playlist: The Full Story  ·  not made for kids  ·  no paid promotion  ·  Engl
 
 TITLE + THUMBNAIL A/B TEST (thumbnails: export/thumbnails/_sheet.jpg)
 -----------------------------------------------------------------------------------------------------
-1 (main)  America Banned Alcohol for 13 Years. It Went About as Well as You'd Think.   + PR_A.jpg (Noah smirk)
-2         Prohibition: How Banning Beer Created Al Capone                              + PR_B.jpg (Noah shocked)
-3         The Dumbest Law in American History? Prohibition, Explained                 + PR_A.jpg
-(Test & Compare rule since 1 Dec: variants must differ in concept. A/B differ in Noah's face only, so make a noir/photo
- C variant before starting the test, e.g. the Izzy & Moe toast photo + "THEY BANNED THIS.")
+1 (main)  America Banned Beer. It Created Al Capone.                       + FINAL_THEY_BANNED_BEER.jpg (owner: "the current thumbnail is great", 2 Dec; = PR6_A, no mug)
+2         America Banned Alcohol for 13 Years. It Went Horribly Wrong.     (title test; make a truly different thumbnail before any thumbnail test)
+Chapters below are from the v1 voice: REGENERATE after the v2 render.
 
 DESCRIPTION
 -----------------------------------------------------------------------------------------------------
