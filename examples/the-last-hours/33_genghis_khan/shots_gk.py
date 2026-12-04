@@ -23,7 +23,7 @@ SHOTS = [
  ((4, "takes"), VID("E4", at=6, dim=0.2)),
  (5, KBP("B56", h=900, rot=-1.0)),
  (6, TCARD("GENGHIS KHAN", "the boss who sent that caravan", "B1")),
- (7, HOST("smirk")),
+ # (7) one-star line cut 4 Dec
  # NOAH INTRO + THE HOA (8-22)
  (8, HOST("wave", ("NOAH", "THE FILE KEEPER"))),
  (9, NMAP(V_WORLD, ops=[("disc", 95.0, 45.0, 2600, "THE MONGOL EMPIRE", 0.3)], z=(1.0, 1.05))),
@@ -362,5 +362,5 @@ SHOTS.sort(key=lambda s: KT(s[0]))
 SHOT_T = [KT(s[0]) for s in SHOTS]; SHOT_T[0] = 0.0          # the cold open owns frame 1
 OV = [
 ]
-POPS = [((7, "spoiler"), 1.4, "smirk"), ((47, "friend"), 1.4, "shock"), ((89, "mom"), 1.4, "laugh"), ((117, "splits"), 1.4, "disappointed"),
+POPS = [((47, "friend"), 1.4, "shock"), ((89, "mom"), 1.4, "laugh"), ((117, "splits"), 1.4, "disappointed"),
         ((144, "google"), 1.4, "laugh"), ((184, "guess"), 1.4, "think")]

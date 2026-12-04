@@ -163,3 +163,8 @@ Production notes:
 - Map labels must stay out of the caption band (moved SONG label up).
 - Whisper with a name prompt invents tails ("see you next time"); confirm by RMS + unprompted pass, then cut in fix_words.py instead of re-recording.
 - Final: 24:23, 20 chapters, 17 MacLeod tracks + Promises to Keep (CC BY). Not scheduled - owner decides.
+
+### 12f. Owner feedback on #33 v1 (4 Dec) - PACING RULE
+- "A lot of silence moments" after jokes: 0.38 s line gap + chunk tails + 0.9 s section gaps made punchlines land in dead air. Now standard: vo/tighten.py (line gap 0.12 s, section 0.30 s, inner pauses capped 0.14 s), word times remapped (no re-transcribe), engine GAPS threshold lowered to 0.1 s in rebuild.sh. Removed ~3 min of silence (24:17 -> 21:12).
+- Music: Sneaky Adventure is BANNED ("really boring"). Replaced by Hyperfun, Investigations, Monkeys Spinning Monkeys, Marty Gots a Plan.
+- Weak joke cut ("he did not leave a one-star review"): to cut a line without renumbering, keep it as a 0.02 s stub with no words and drop its shot/POP/sound hit.
