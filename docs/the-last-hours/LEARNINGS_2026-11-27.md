@@ -155,3 +155,11 @@ Production notes:
 ## 12d. Genghis voice (4 Dec 2026)
 - Respell foreign names for the voice only (vo_tts.txt from prep.py); captions keep vo_lines.txt spellings.
 - 208 lines = ~7 h on CPU; retake doubtful lines with fix_takes + fix_pick (compare to vo_lines). Whisper with a name prompt can invent tails ("see you next time"): recheck unprompted before retaking.
+
+### 12e. File #33 Genghis Khan (4 Dec 2026) - funny-doc build #2
+- Same engine as #32: build_render_saddam.py gk33 + patch_gk33/toon/audio/faces/caps/numfonts, music offset 0 (rebuild.sh). ALWAYS rerun rebuild.sh after editing shots or cfg - a stale render_<key>.py crashed QA (VFILE None).
+- Stock-clip audit on the QA sheet before rendering: drop anachronisms (Napoleonic re-enactors, cowboy riders, modern archers with flags) - use miniatures (Jami' al-tawarikh) or KB stills instead.
+- Tall miniatures that don't crop well to 16:9: save a cropped copy as a new asset (B62 = lower half of B27) instead of fighting CROP fractions.
+- Map labels must stay out of the caption band (moved SONG label up).
+- Whisper with a name prompt invents tails ("see you next time"); confirm by RMS + unprompted pass, then cut in fix_words.py instead of re-recording.
+- Final: 24:23, 20 chapters, 17 MacLeod tracks + Promises to Keep (CC BY). Not scheduled - owner decides.
