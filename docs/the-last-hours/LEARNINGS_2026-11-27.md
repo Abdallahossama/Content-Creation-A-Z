@@ -168,3 +168,8 @@ Production notes:
 - "A lot of silence moments" after jokes: 0.38 s line gap + chunk tails + 0.9 s section gaps made punchlines land in dead air. Now standard: vo/tighten.py (line gap 0.12 s, section 0.30 s, inner pauses capped 0.14 s), word times remapped (no re-transcribe), engine GAPS threshold lowered to 0.1 s in rebuild.sh. Removed ~3 min of silence (24:17 -> 21:12).
 - Music: Sneaky Adventure is BANNED ("really boring"). Replaced by Hyperfun, Investigations, Monkeys Spinning Monkeys, Marty Gots a Plan.
 - Weak joke cut ("he did not leave a one-star review"): to cut a line without renumbering, keep it as a 0.02 s stub with no words and drop its shot/POP/sound hit.
+
+### 12g. Uploads 5 Dec
+- #32 Prohibition re-cut with tighten.py too (23:35 -> 20:43), scheduled Wed 30 Dec 22:00 (wuLplByb76E); #33 Genghis Sat 2 Jan 22:00 (Oz7s0CrAHsE). Cadence = Wed + Sat 22:00 Cairo.
+- Big-file upload: file_upload takes ONE ~9.5 MB part per call (batch total also capped at 10.4 MB) -> split, feed each part to a hidden input, sort by name, new File(parts), DataTransfer onto ytcp-uploads-file-picker input. If the Create menu is hidden, click the 'Upload videos' paper-item via JS.
+- After upload + schedule: delete local masters/build media (owner OK 5 Dec); YouTube is the archive.
