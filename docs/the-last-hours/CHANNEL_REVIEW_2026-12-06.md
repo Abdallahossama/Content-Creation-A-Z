@@ -109,3 +109,10 @@ Göring XJYc9KLbzJ0 "WHO HELPED HIM?!" · Alcatraz 1946 MiC9JTGkWq8 "48 HOURS OF
 Cole & Roe qxCLouHiLjE "INTO THE FOG" · Flannan Rz0qyy9-7GE "THE LAMP WENT OUT". Script make_dec6.py, sheet SHEET_dec6.jpg.
 TODO: Flannan geograph photos are CC BY-SA 2.0 - add photographer names (geograph 3201960, 3206197) to that video's description credits.
 Check each one's CTR 48 h after release (12, 16, 19, 23, 26 Dec); under 2% -> swap.
+
+## 8. Correction (6 Dec, later)
+The thumbnails in §7 did NOT go live. All 5 queued videos (Göring, Alcatraz 1946, Indianapolis, Cole & Roe, Flannan) still carry
+the 25 Nov A/B tests (3 titles + 3 old thumbnails, "Test hasn't started yet"), and a test overrides any single uploaded thumbnail:
+Studio accepts the upload and Save, but the test thumbnails stay. To set a new thumbnail: stop the old test first (needs the owner's OK),
+keep the current main title, then upload.
+Owner picks (6 Dec): Flannan = flannan_F.jpg; Göring / Alcatraz 1946 / Indianapolis / Cole & Roe = *_G.jpg (make_dec6b.py, Noah not forced centre).
