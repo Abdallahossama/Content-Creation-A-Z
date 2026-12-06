@@ -119,3 +119,20 @@ Owner picks (6 Dec): Flannan = flannan_F.jpg; Göring / Alcatraz 1946 / Indianap
 FIXED (6 Dec, owner "Yes, stop them"): the 5 old A/B experiments deleted (View test report -> New test -> Continue = "This deletes your
 current experiment", then reload; no new test created), current main titles kept, thumbnails uploaded + saved, verified in the Content list:
 Göring goering_G, Alcatraz 1946 alcatraz46_G, Indianapolis indianapolis_G, Cole & Roe cole_roe_G, Flannan flannan_F.
+
+## 9. New release rhythm (6 Dec, owner)
+- **2 long videos a week, Saturday + Sunday, 22:00 Cairo** (replaces Wed + Sat). Owner picked the first two; the rest is my order.
+
+| Date | Video | ID |
+|---|---|---|
+| Sat 12 Dec | Genghis Khan "River of Blood" | Oz7s0CrAHsE |
+| Sun 13 Dec | Cartoon Network | 282IEfMFzYw |
+| Sat 19 Dec | Prohibition "America Banned Beer" | wuLplByb76E |
+| Sun 20 Dec | Göring | XJYc9KLbzJ0 |
+| Sat 26 Dec | USS Indianapolis | YXgJ09aCfXw |
+| Sun 27 Dec | Alcatraz 1946 | MiC9JTGkWq8 |
+| Sat 2 Jan | Flannan Isles | Rz0qyy9-7GE |
+| Sun 3 Jan | Cole & Roe | qxCLouHiLjE |
+
+All 8 verified in the Studio Content list. CTR checks move to 48 h after these dates.
+- The 4 Shorts comments posted from the personal account were removed (owner OK), on rkeZeoYq1to, vC0fLGBtvxU, L0YS7Y3U2Gg and ccw9IAFC6fI.
