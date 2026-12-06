@@ -116,3 +116,6 @@ the 25 Nov A/B tests (3 titles + 3 old thumbnails, "Test hasn't started yet"), a
 Studio accepts the upload and Save, but the test thumbnails stay. To set a new thumbnail: stop the old test first (needs the owner's OK),
 keep the current main title, then upload.
 Owner picks (6 Dec): Flannan = flannan_F.jpg; Göring / Alcatraz 1946 / Indianapolis / Cole & Roe = *_G.jpg (make_dec6b.py, Noah not forced centre).
+FIXED (6 Dec, owner "Yes, stop them"): the 5 old A/B experiments deleted (View test report -> New test -> Continue = "This deletes your
+current experiment", then reload; no new test created), current main titles kept, thumbnails uploaded + saved, verified in the Content list:
+Göring goering_G, Alcatraz 1946 alcatraz46_G, Indianapolis indianapolis_G, Cole & Roe cole_roe_G, Flannan flannan_F.
