@@ -9,7 +9,7 @@
 | **No graphic content.** Never show executions, gallows in use, dead bodies. One plain line for deaths. No glorifying words (genius, legend, outsmarted). Nazi-era: no swastika-heavy frames and never in thumbnails. | YouTube advertiser rules (research.md §13 in the Göring file) |
 | **Never permanently delete** (videos, comments, files). Archive, move, or set Private ("OLD COPY"). Ask the owner to delete their own duplicates. | Standing instruction |
 | **Never type passwords/credentials, create accounts, or solve CAPTCHAs.** | Safety |
-| **Don't toggle the "altered content / AI" disclosure**; the owner does it. | Owner: "I will do it later by myself" |
+| **Don't toggle the "altered content / AI" disclosure**; the owner does it. | Owner: "I will do it later by myself" Upload sheets must not say Yes for the owner's own voice clone or the illustrated host alone: YouTube does not require it. Realistic AI scenes DO need Yes. |
 | **No text over text** on screen: one text per screen slot; the next replaces the previous. | `edit-notes-last-hours.md` |
 | **No 8-bit voice joins** (ffmpeg anullsrc concat); decode to float, insert numpy zeros. | `clean-voice-mix.md` |
 
