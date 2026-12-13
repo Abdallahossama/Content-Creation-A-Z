@@ -11,6 +11,7 @@ what the owner approved, what they rejected, what the numbers said, and the exac
 **Read in this order, every new session:**
 1. `docs/00-START-HERE.md`: the map (channels, folders, what lives where).
 2. `docs/01-OWNER-RULES.md`: the hard rules. They override every default you have.
+   **🚦 Every new Last Hours video must PASS `docs/the-last-hours/NEXT_VIDEO_GATE.md` (topic gate before the script, script gate before the voice). Owner order, 13 Dec 2026.**
 3. The playbook for the job:
    - a Last Hours long video, Shorts, packaging or upload → `docs/02-LAST-HOURS-PLAYBOOK.md`
    - a "Full Story" video (studios, companies, biographies; Omar Qany vibe): EDIT STANDARD → `docs/15-FULL-STORY-EDIT-STANDARD.md` (posters, faces, captions, fonts, audio — approved 29 Nov 2026)

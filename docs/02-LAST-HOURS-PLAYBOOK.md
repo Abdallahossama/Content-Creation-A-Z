@@ -4,7 +4,9 @@ Reference build: `examples/the-last-hours/13_goering_last_night/` (research, ass
 and its engine `templates`-equivalent files: `render_goering.py`, `vo/*.py`, `dl_assets.py`, `ocr_docs.py`, `thumbs_goering.py`.
 Read `docs/the-last-hours/LESSONS.md` first.
 
-## 0. Pick the topic
+## 0. 🚦 Pass the gate, then pick the topic
+- **MANDATORY (owner, 13 Dec 2026):** `docs/the-last-hours/NEXT_VIDEO_GATE.md`. Run `topic_demand.py` and `gate.py topic` before the script, `gate.py script` before the voice. No PASS, no video.
+- Current ranked ideas: `docs/the-last-hours/research/VIRAL_IDEAS_2026-12-13.md`.
 - Famous name in the title is what makes YouTube suggest it (Alcatraz, Roanoke, D.B. Cooper got impressions; "129 men vanished" without "Franklin" did not).
 - Proven breakout formula (Oct 2026): **"They Asked [famous name] [question]. He [answer held back]."** on WWII interrogation records,
   ~10 min, B&W face + 1-3 words on a red block. Our version: famous person + their last hours + the primary record.

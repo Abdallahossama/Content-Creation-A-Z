@@ -46,3 +46,6 @@ Everything else: just do it and report the result. The owner wants finished resu
 - **Show what we talk about:** full, sharp posters for every film mentioned; no women on posters (pick another version / paint out / logo).
 - **Captions:** Montserrat ExtraBold + outline + shadow, yellow spoken word, no box. Numbers in Luckiest Guy.
 - **Audio:** no robotic "exciter" on the voice; calm short hook music; music low (beds -12 dB).
+
+## 🚦 13 Dec 2026: the gate (owner order)
+Every new Last Hours video must PASS `docs/the-last-hours/NEXT_VIDEO_GATE.md` before script and before voice. Exceptions only with the owner's explicit OK.

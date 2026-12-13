@@ -192,3 +192,6 @@ Full report: docs/the-last-hours/DEEP_ANALYSIS_2026-12-13.md
 - Winners share ONE OBJECT that carries the film (dummy head, sheet of paper, tape), file-vs-legend lines, and clock times that add problems. Alcatraz, Franklin and Cooper also open inside a real scene.
 - Score videos by hours per 1,000 impressions (Alcatraz 18.2, Franklin 14.3, Saddam 13.0; Vice City 3.2, Roanoke 2.3).
 - Targets: CTR 4%+, 75%+ at 0:30, 50%+ halfway.
+
+## 🚦 13 Dec 2026: gate + viral ideas
+The lessons are now a script: tools/last-hours/gate.py (see NEXT_VIDEO_GATE.md). Breakout title shape: "The [object/person] That Led America to [famous name]". Ideas: research/VIRAL_IDEAS_2026-12-13.md.
