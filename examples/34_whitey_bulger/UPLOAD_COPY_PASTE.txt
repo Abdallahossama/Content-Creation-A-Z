@@ -12,7 +12,7 @@ TITLE (main first; the other two are for an A/B test)
 2  They Said No Three Times. Then Whitey Bulger's 4th Form Got Through.
 3  Whitey Bulger's Last 12 Hours, From the Prison's Own Paperwork
 
-THUMBNAILS: export/thumbnails (A, B, C). Need your OK.
+THUMBNAIL: 34_B_survived_12_hours.jpg (owner OK, 13 Dec 2026). Copy next to the video in F:/LastHours_exports.
 
 DESCRIPTION
 --------------------------------------------------------------------------

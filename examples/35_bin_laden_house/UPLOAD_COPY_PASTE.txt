@@ -12,7 +12,7 @@ TITLE (main first; the other two are for an A/B test)
 2  4 Electric Meters. 1 House. How They Found Osama Bin Laden
 3  Inside Osama Bin Laden's House: 5 Clues and One Night
 
-THUMBNAILS: export/thumbnails (A, B, C). Need your OK.
+THUMBNAIL: 35_C_four_meters.jpg (owner OK, 13 Dec 2026). Copy next to the video in F:/LastHours_exports.
 
 DESCRIPTION
 --------------------------------------------------------------------------

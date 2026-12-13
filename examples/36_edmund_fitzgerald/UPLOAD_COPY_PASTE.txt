@@ -12,7 +12,7 @@ TITLE (main first; the other two are for an A/B test)
 2  "We Are Holding Our Own": The Edmund Fitzgerald, Call by Call
 3  29 Men, 5 Words, No Call for Help: The Edmund Fitzgerald
 
-THUMBNAILS: export/thumbnails (A, B, C). Need your OK.
+THUMBNAIL: 36_A_ten_minutes.jpg (owner OK, 13 Dec 2026). Copy next to the video in F:/LastHours_exports.
 
 DESCRIPTION
 --------------------------------------------------------------------------

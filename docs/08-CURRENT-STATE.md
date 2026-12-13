@@ -109,11 +109,11 @@ Two Shorts moved:
 - 14 Nov: Cole & Roe (qxCLouHiLjE) and Indianapolis (YXgJ09aCfXw) captions published too; Studio Languages > Drafts tab is empty (check THAT tab, not All).
 
 ## 13 Dec 2026: files 34, 35, 36 finished (NOT uploaded, no dates yet)
-| File | Master (F:/LastHours_exports) | Length | Thumbnail pick |
+| File | Master (F:/LastHours_exports) | Length | Thumbnail (owner OK) |
 |---|---|---|---|
 | 34 Whitey Bulger | TheLastHours_34_Whitey_Bulger.mp4 | 9:22 | B "survived 12 hours" |
 | 35 The house in Abbottabad | TheLastHours_35_Bin_Laden_House.mp4 | 8:43 | C "four meters" |
 | 36 The Edmund Fitzgerald | TheLastHours_36_Edmund_Fitzgerald.mp4 | 8:55 | A "ten minutes" |
 
-All three passed gate.py (topic + script). Upload sheets and captions: each episode's `export/` folder. The owner still has to pick the thumbnails and dates and upload the files.
+All three passed gate.py (topic + script). Upload sheets and captions: each episode's `export/` folder. Thumbnails approved 13 Dec. The owner still has to confirm dates (proposed: Sat 9, Sun 10, Sat 16 Jan 22:00) and upload the files.
 Build tool = `tools/last-hours/_tools/kit` (build.sh, keys.py, render.sh, sheets.py).
