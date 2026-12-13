@@ -117,3 +117,7 @@ Two Shorts moved:
 
 All three passed gate.py (topic + script). Upload sheets and captions: each episode's `export/` folder. Thumbnails approved 13 Dec. The owner still has to confirm dates (proposed: Sat 9, Sun 10, Sat 16 Jan 22:00) and upload the files.
 Build tool = `tools/last-hours/_tools/kit` (build.sh, keys.py, render.sh, sheets.py).
+
+## 13 Dec 2026, 23:25 Cairo: first numbers
+- Cartoon Network (282IEfMFzYw): 4 impressions, 0 views after 1 h 25. Genghis (Oz7s0CrAHsE): 7 impressions, 4 views (all direct) after 25 h. Not a click problem: YouTube has hardly shown them. Re-check 14 Dec.
+- Göring Short took off; proposed to the owner: release the long Göring file (XJYc9KLbzJ0, now 20 Dec) early. Awaiting OK. Göring Shorts 2 and 3 are set for 14 and 15 Dec.

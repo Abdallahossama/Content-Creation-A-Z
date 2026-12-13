@@ -208,3 +208,19 @@ The lessons are now a script: tools/last-hours/gate.py (see NEXT_VIDEO_GATE.md).
 9. `bgs.py` first when a card uses a clip, webp or gif as its background, or qa crashes.
 10. Captions and source labels over report text broke "no text over text" in the first final renders. `patch_doccap.py` (run by build.sh) now darkens the page behind the caption band and the label, and keeps the red underline in the gap under the marked line (on tight typed pages it used to strike out the next line).
 11. Look at the doc shots near the END of each shot, at 640 px or larger, BEFORE rendering. The small mid-shot qa sheet hid fault 10, and it cost a second render of two videos.
+
+## 13 Dec 2026: the Göring Short (xoFhkNH8cN0), fastest Short so far
+916 views in its first evening (94% Shorts feed), 53% stayed, 13 likes, +2 subs. Read at 23:25 Cairo, so the numbers are early.
+
+| Short | Views | Stayed |
+|---|---|---|
+| Göring, 100 searches | 916 | 53% |
+| EgyptAir, 107 seconds | 262 | 39% |
+| Cyclops, sister ships | 181 | 66% |
+| Cyclops, Baltimore | 150 | 23% |
+| EgyptAir, engines | 42 | 25% |
+
+1. A high "stayed" score alone is not enough: Cyclops held 66% and stopped at 181 views. The visible differences are the world-famous name and the WW2 subject (likely cause, not proven).
+2. Shape to copy: famous name + big number + impossible result ("They Searched Göring 100 Times. He Still Had Cyanide."). On-screen hook = 2 + 2 words ("100 SEARCHES. DEAD ANYWAY.").
+3. It is the long file's cold open, uncut: the whole puzzle in 44 s, ending on "how?". It opens with "Imagine", so the no-Imagine rule is for long files only and stays a test.
+4. MISTAKE: the Short went out 7 days BEFORE its long file (20 Dec), with Related video = None. It promises "the full file" and viewers cannot find it. Whenever a long file is moved, move its Shorts too: long first, Shorts after, related video set on the day.
