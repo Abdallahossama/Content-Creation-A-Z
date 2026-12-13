@@ -143,3 +143,5 @@ All 8 verified in the Studio Content list. CTR checks move to 48 h after these d
 - Likely causes (inferred, YouTube gives no reason): the last tests had weak CTR (Pixar 1.3%, DreamWorks 1.5%), 0% regular viewers, 20 subscribers,
   and the title never says "Genghis Khan", which breaks the §5 rule (famous name in the first 3 words).
 - Cartoon Network (13 Dec 22:00) has the same title fault. Retitling both awaits the owner's OK. Re-check Genghis 48 h after release.
+- **Retitled 13 Dec (owner OK), verified in Studio:** "Genghis Khan: They Killed His Messengers. He Destroyed Their Empire." and
+  "Cartoon Network: From 100 Million Homes to Losing 34 Million". Thumbnails unchanged. Genghis changed ~17 h after release.
