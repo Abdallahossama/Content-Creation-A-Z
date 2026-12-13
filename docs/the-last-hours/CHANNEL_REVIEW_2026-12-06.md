@@ -136,3 +136,10 @@ Göring goering_G, Alcatraz 1946 alcatraz46_G, Indianapolis indianapolis_G, Cole
 
 All 8 verified in the Studio Content list. CTR checks move to 48 h after these dates.
 - The 4 Shorts comments posted from the personal account were removed (owner OK), on rkeZeoYq1to, vC0fLGBtvxU, L0YS7Y3U2Gg and ccw9IAFC6fI.
+
+## 10. Genghis Khan first-day check (13 Dec, 17 h after release)
+- **1 impression, 0 views, so this is distribution, not CTR.** At 18 h Pixar had 1,431 impressions and DreamWorks 307.
+- Ruled out: public, playable in 249 countries including the US, no claims, 1080p, found in search by exact title.
+- Likely causes (inferred, YouTube gives no reason): the last tests had weak CTR (Pixar 1.3%, DreamWorks 1.5%), 0% regular viewers, 20 subscribers,
+  and the title never says "Genghis Khan", which breaks the §5 rule (famous name in the first 3 words).
+- Cartoon Network (13 Dec 22:00) has the same title fault. Retitling both awaits the owner's OK. Re-check Genghis 48 h after release.
