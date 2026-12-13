@@ -195,3 +195,16 @@ Full report: docs/the-last-hours/DEEP_ANALYSIS_2026-12-13.md
 
 ## 🚦 13 Dec 2026: gate + viral ideas
 The lessons are now a script: tools/last-hours/gate.py (see NEXT_VIDEO_GATE.md). Breakout title shape: "The [object/person] That Led America to [famous name]". Ideas: research/VIRAL_IDEAS_2026-12-13.md.
+
+## 13 Dec 2026: files 34-36 (doc kit v2, the first three videos built under the gate)
+1. Run `_tools/kit/keys.py` before every render: a cue word that is not really spoken does not fail, it silently fires 0.3 s into the line. Clock times lose the colon ("9:04" is matched as `904`).
+2. CAPFIX pairs `(line, "word")` are caption corrections, not cues. Never "repair" them as cues.
+3. Title cards (TCARD): keep the big text to a time or a date ("3:30 PM"), put the rest in the sub line. `patch_tcard.py` now shrinks and wraps both so they never run over the picture.
+4. The LAST HOURS stamp never goes on a title card: give it the next plain picture.
+5. Maps: check that every pin is inside the frame AND above the caption band. For the Great Lakes, use the state shapes with the lakes cut out (country shapes show Lake Superior as land).
+6. Report pages with injury text: `DOCFADE = {page: y}` in shots_*.py darkens the page below that line.
+7. One picture used many times (the house model): give each use its own crop, so it reads as a new shot.
+8. Wikimedia: ask for its standard thumbnail widths, one at a time; full-size bursts get a 429 block.
+9. `bgs.py` first when a card uses a clip, webp or gif as its background, or qa crashes.
+10. Captions and source labels over report text broke "no text over text" in the first final renders. `patch_doccap.py` (run by build.sh) now darkens the page behind the caption band and the label, and keeps the red underline in the gap under the marked line (on tight typed pages it used to strike out the next line).
+11. Look at the doc shots near the END of each shot, at 640 px or larger, BEFORE rendering. The small mid-shot qa sheet hid fault 10, and it cost a second render of two videos.

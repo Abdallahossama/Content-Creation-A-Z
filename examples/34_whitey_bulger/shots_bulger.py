@@ -1,5 +1,6 @@
+DOCFADE = {"E1p57": 0.337}      # below the 7:37 line the page goes dark: no injury text
 COLEMAN, HAZEL, BOSTON, MONICA, ALCA, ATLANTA = (-82.0, 28.76), (-79.63, 39.66), (-71.06, 42.35), (-118.49, 34.02), (-122.42, 37.83), (-84.39, 33.71)
-V_EAST, V_USA, V_WV = (-80.5, 34.5, 13.0), (-96.0, 38.5, 24.0), (-79.8, 39.6, 4.5)
+V_EAST, V_USA, V_WV = (-80.5, 33.6, 30.0), (-102.5, 36.5, 50.0), (-79.8, 39.6, 4.5)
 PH = (0.045, 0.045, 0.955, 0.92)                      # Park Service prints: trim the white border and caption
 PG = (0.0, 0.0, 0.94, 1.0)                            # archive scans: trim the ruler
 SHOTS = [
@@ -64,7 +65,7 @@ SHOTS = [
  ((29, "stable"), KBP("A3", h=880, rot=-1.0)),
  (30, DOC("E1p63", [("34", (30, "thirteen|13"))])),
  (31, DOC("E1p63", [("3", (31, "misleading"))], zoom=1.15)),
- (32, TCARD("WED 3 OCT 2018", "The form reaches the top", "D1")),
+ (32, TCARD("3 OCT 2018", "The form reaches the top", "D1")),
  ((32, "answer"), COUNTER([((32, "two"), "CARE LEVEL 2")], "THE SAME AFTERNOON", "E1p41", size=300)),
  (33, DOC("E1p41", [("21", (33, "list")), ("23", (33, "concerns"))])),
  ((33, "nine"), VID("H9", at=7.0)),
@@ -81,17 +82,17 @@ SHOTS = [
  ((38, "missed"), KB("C20", z=(1.04, 1.16))),
  (39, KB("C15", crop=(0.05, 0.2, 0.95, 0.72), z=(1.02, 1.1))),
  ((39, "cell"), KB("C1", crop=PH, z=(1.04, 1.12), c0=(0.4, 0.45))),
- (40, DOC("B1", [((250, 900, 1560, 1010), (40, "form"))])),
+ (40, DOC("B1", [((130, 785, 1620, 862), (40, "form"))])),
  ((40, "know"), KB("A5", crop=(0.0, 0.0, 0.5, 1.0), z=(1.0, 1.08), c0=(0.5, 0.4))),
  ((40, "organized|south"), KB("G1", crop=(0.02, 0.02, 0.98, 0.96), z=(1.04, 1.14))),
  (41, VID("A13", at=12.0)),
- ((41, "denied"), KB("F1", z=(1.04, 1.16), c0=(0.5, 0.6))),
+ ((41, "denied"), KB("F1", crop=(0.3, 0.18, 1.0, 0.95), z=(1.02, 1.12))),
  (42, KBP("A4", h=880, rot=-1.0)),
  ((42, "california|caught"), KB("F13", z=(1.04, 1.12))),
  ((42, "eight|800"), COUNTER([((42, "eight|800"), "$800,000+")], "INSIDE THE WALLS  ·  SANTA MONICA, JUNE 2011", "F11", size=330)),
  ((42, "jury"), KB("G8", z=(1.04, 1.12))),
  ((42, "two|life"), KBP("A3", h=880, rot=1.0)),
- (43, KB("F1", z=(1.15, 1.3), c0=(0.5, 0.6))),
+ (43, KB("F1", crop=(0.3, 0.18, 1.0, 0.95), z=(1.14, 1.02))),
  # SCREENING
  (44, KB("D1", z=(1.1, 1.25))),
  ((44, "two|three"), VID("H9", at=2.0)),
@@ -130,13 +131,13 @@ SHOTS = [
  (63, VID("H4", at=12.5)),
  (64, TCARD("6:10 AM", "Tuesday, 30 October 2018  ·  the cell doors unlock", "D1")),
  ((64, "cellmate"), DOC("E1p57", [("6", (64, "cellmate"))], zoom=1.5)),
- (65, TCARD("6:19 AM", "Two men go in", "E1p57")),
+ (65, TCARD("6:19 AM", "Two men go in", "D1")),
  ((65, "twelve|lobby"), VID("H9", at=0.5)),
  (66, DOC("E1p57", [("8", (66, "come"))], zoom=1.5)),
  ((66, "camera"), VID("H2", at=5.0)),
  (67, TCARD("7:37 AM", "An officer walks the unit", "D1")),
  ((67, "officer"), VID("H4", at=6.0)),
- (68, TCARD("ABOUT 8:21 AM", "Someone goes in", "D1")),
+ (68, TCARD("8:21 AM", "About 8:21, someone goes in", "D1")),
  ((68, "pulse|bunk"), KB("D1", z=(1.15, 1.04), dim=0.35)),
  (69, VID("H9", at=8.0)),
  # AFTER
@@ -167,8 +168,8 @@ OV = [
  (0, -0.8, "hookleft", ("12 HOURS.", "THAT'S ALL.")),
  (3, "twelve|12", "typecenter", "12 HOURS IN THIS BUILDING"),
  (4, 0.0, "badge", "NOVEMBER 1959"),
- (8, 0.0, "brand", None),
- (8, 0.0, "badge", "MON 29 OCT 2018  ·  ABOUT 6:00 PM"),
+ (8, "sun", "brand", None),
+ (9, 0.0, "badge", "MON 29 OCT 2018  ·  ABOUT 6:00 PM"),
  (10, "lobby", "under", "IN THE LOBBY: 6:19 PM  ·  HAZELTON TIMELINE"),
  (11, 0.3, "list", ("TREATMENT: COMPLETE", "PRISON: NORMAL")),
  (13, 0.0, "badge", "FEBRUARY 2018"),
@@ -195,7 +196,7 @@ OV = [
  (60, 0.3, "typecenter", "ONE MAN'S WORD"),
  (63, 0.2, "typecenter", "9 HOURS. NOTHING ON THE RECORD."),
  (65, "twelve|lobby", "typecenter", "6:19 PM → 6:19 AM"),
- (68, "nine|9:04", "under", "PRONOUNCED DEAD: 9:04 AM"),
+ (68, "904", "under", "PRONOUNCED DEAD: 9:04 AM"),
  (69, 0.3, "typecenter_red", "ALMOST TWO HOURS"),
  (70, "four|years", "badge", "AUGUST 2022"),
  (71, 0.3, "list", ("FOTIOS GEAS", "VOLUNTARY MANSLAUGHTER, ASSAULT", "+25 YEARS")),

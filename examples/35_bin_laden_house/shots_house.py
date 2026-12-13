@@ -1,5 +1,5 @@
 ABB, JAL, ISB, KABUL = (73.243, 34.169), (70.498, 34.400), (73.05, 33.69), (69.18, 34.53)
-V_PAK, V_RAID = (70.5, 31.5, 15.0), (71.9, 34.2, 5.2)
+V_PAK, V_RAID = (72.2, 33.4, 9.0), (71.9, 34.2, 5.2)
 REAL = (0.0, 0.0, 0.975, 0.775)                      # H1: the house without the crowd at the wall
 REAL2 = (0.0, 0.0, 0.915, 0.8)                       # H2: same rule
 SITA, SITB, SIDE = (0.0, 0.248, 0.611, 0.764), (0.4248, 0.057, 0.8, 0.3737), (0.59, 0.319, 1.0, 0.665)      # Situation Room: checked men-only crops
@@ -19,13 +19,13 @@ SHOTS = [
  ((3, "burned"), VID("E7", at=1.0)),
  (4, KB("H4", crop=(0.335, 0.06, 1.0, 1.0), z=(1.04, 1.16))),
  ((4, "tricks|every"), KB("H7", z=(1.2, 1.05), c0=(0.55, 0.45))),
- (5, KB("H7", z=(1.03, 1.12))),
+ (5, KB("H7", crop=(0.05, 0.3, 0.6, 0.78), z=(1.03, 1.12))),
  ((5, "night"), VID("E1", at=2.0)),
  (6, HOST("serious")),
  # FOLLOWING THE COURIER
  (7, TCARD("AUGUST 2010", "The CIA is following a courier", "C1")),
  ((7, "courier"), KB("C2", z=(1.04, 1.12))),
- (8, VID("E17", at=0.5, crop=(0.0, 0.0, 1.0, 0.56))),
+ (8, KB("C1", z=(1.04, 1.14))),
  ((8, "leads"), NMAP(V_PAK, ops=[("pin", *ISB, "ISLAMABAD", 0.0), ("pin", *ABB, "ABBOTTABAD", 0.4)])),
  (9, KB("H5", crop=(0.335, 0.07, 1.0, 1.0), z=(1.04, 1.2))),
  (10, KB("H3", crop=(0.48, 0.34, 0.935, 0.97), z=(1.04, 1.14))),
@@ -34,7 +34,7 @@ SHOTS = [
  (11, KB("H6", z=(1.1, 1.22))),
  ((11, "windows"), KB("H8", z=(1.06, 1.16), c0=(0.5, 0.4))),
  (12, KB("P14", z=(1.02, 1.08))),
- ((12, "fortress"), KB("H7", z=(1.06, 1.16))),
+ ((12, "fortress"), KB("H7", crop=(0.4, 0.45, 0.98, 0.97), z=(1.02, 1.12))),
  (13, VID("E19", at=0.5)),
  ((13, "analysts|looking"), KB("C7", z=(1.04, 1.12), dim=0.1)),
  # THE CLUES
@@ -70,7 +70,7 @@ SHOTS = [
  (27, KBP("B3", crop=OBL, h=880, rot=-1.0)),
  ((27, "cowboy|hat"), KB("H4", crop=(0.335, 0.06, 1.0, 1.0), z=(1.1, 1.3))),
  (28, KBP("H2", crop=REAL2, h=740, rot=-1.0)),
- (29, KB("H7", z=(1.1, 1.22), c0=(0.6, 0.45))),
+ (29, KB("H7", crop=(0.0, 0.15, 0.62, 0.7), z=(1.12, 1.02))),
  ((29, "market|too"), VID("E19", at=3.0)),
  (30, VID("E13", at=0.5, z=(1.25, 1.3), c=(0.3, 0.35))),
  ((30, "uncle|poor"), KBP("B2", crop=(0.575, 0.08, 0.9, 0.39), h=760, rot=1.0)),
@@ -85,8 +85,8 @@ SHOTS = [
  (34, KB("H9", z=(1.02, 1.1))),
  (35, KB("H7", z=(1.02, 1.1))),
  ((35, "shadows|tall"), KBP("H12", h=760, rot=0.8)),
- ((35, "trees"), KB("H7", z=(1.35, 1.45), c0=(0.35, 0.6))),
- ((35, "trash"), KB("H7", z=(1.4, 1.5), c0=(0.65, 0.6))),
+ ((35, "trees"), KB("H7", crop=(0.0, 0.4, 0.5, 0.85), z=(1.02, 1.12))),
+ ((35, "trash"), KB("H7", crop=(0.5, 0.45, 1.0, 0.9), z=(1.02, 1.12))),
  (36, KB("P3", z=(1.02, 1.08))),
  (37, KB("C5", z=(1.04, 1.12))),
  ((37, "inside"), VID("E16", at=1.0)),
@@ -106,7 +106,7 @@ SHOTS = [
  (45, KB("P15", z=(1.02, 1.08))),
  ((45, "obama"), KB("P2", z=(1.04, 1.12))),
  # THE NIGHT
- (46, TCARD("1:51 PM IN WASHINGTON", "Sunday, 1 May 2011  ·  10:51 PM in Pakistan", "C9")),
+ (46, TCARD("1:51 PM", "Washington, Sunday 1 May 2011  ·  10:51 PM in Pakistan", "C9")),
  ((46, "helicopters"), NMAP(V_RAID, ops=[("pin", *JAL, "JALALABAD, AFGHANISTAN", 0.0), ("pin", *ABB, "ABBOTTABAD", 0.2), ("arrow", JAL, ABB, "", 0.5)])),
  (47, KB("N1", z=(1.04, 1.14))),
  ((47, "dark"), VID("E22", at=0.5)),
@@ -118,7 +118,7 @@ SHOTS = [
  ((49, "solid"), KB("H6", z=(1.2, 1.32))),
  (50, KB("P1", crop=SITA, z=(1.02, 1.08))),
  ((50, "go"), KB("N11", z=(1.04, 1.14))),
- (51, KB("H7", z=(1.03, 1.16), c0=(0.4, 0.5))),
+ (51, KB("H7", crop=(0.05, 0.3, 0.6, 0.78), z=(1.14, 1.02))),
  ((51, "bricks|doors"), VID("E16", at=4.0)),
  (52, TCARD("12:35 AM", "The lights come back on", "H5")),
  ((52, "proved"), VID("E10", at=0.5)),
@@ -161,7 +161,7 @@ OV = [
  (0, -0.8, "hookleft", ("10 DAYS", "LEFT.")),
  (3, "eighteen|18", "under", "WALLS UP TO 18 FEET"),
  (5, 0.3, "typecenter", "THE HOUSE"),
- (7, 0.0, "brand", None),
+ (7, "courier", "brand", None),
  (9, "shocked", "quote", ("“We were shocked by what we saw.”", "SENIOR U.S. OFFICIAL, 2 MAY 2011")),
  (12, "leon|head", "nameplate", ("LEON PANETTA", "DIRECTOR OF THE CIA, 2011")),
  (17, "view", "under", "LEON PANETTA, CIA DIRECTOR"),
@@ -178,7 +178,7 @@ OV = [
  (47, "power|abbottabad", "typecenter", "NO LIGHTS"),
  (49, 0.0, "badge", "12:30 AM"),
  (51, 0.2, "subpop", None),
- (54, 0.2, "typecenter_red", "HE WASN'T ARMED"),
+ (54, "corrected", "typecenter_red", "HE WASN'T ARMED"),
  (55, "helicopter", "quote", ("“Helicopter hovering above Abbottabad" + chr(10) + "at 1AM (is a rare event).”", "SOHAIB ATHAR ON TWITTER, 12:58 AM")),
  (58, 0.0, "badge", "ABOUT 1:06 AM"),
  (60, 0.0, "badge", "SUN 1 MAY  ·  11:35 PM, WASHINGTON"),

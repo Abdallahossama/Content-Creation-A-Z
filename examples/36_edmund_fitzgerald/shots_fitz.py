@@ -1,9 +1,10 @@
 SUP, DET, WFP, WRECK, CARI, MICH = (-92.02, 46.71), (-83.05, 42.33), (-84.95, 46.77), (-85.11, 47.0), (-85.83, 47.36), (-85.85, 47.75)
-V_LAKES, V_SUP, V_EAST = (-87.0, 45.6, 9.0), (-88.3, 47.4, 5.4), (-85.4, 47.15, 2.2)
+V_LAKES, V_SUP, V_EAST = (-87.0, 44.2, 17.0), (-88.4, 47.5, 9.4), (-85.4, 47.05, 3.4)
+MS._STATES = None; _LK = MS.states(); MS._STATES = []; MS.feats = lambda: _LK; MS._BASES.clear()      # lakes cut out of the land
 ROUTE = [SUP, (-90.6, 47.15), (-88.9, 47.75), (-87.2, 47.95), (-86.25, 47.62), (-85.6, 47.42)]
 LAST = [(-85.6, 47.42), (-85.35, 47.2), WRECK]
 SLIDE = (0.06, 0.07, 0.94, 0.93)
-BELL = (0.1, 0.12, 0.95, 0.62)
+BELL = (0.35, 0.02, 1.0, 0.42)
 SHOTS = [
  # HOOK
  (0, KB("A4", z=(1.02, 1.14), c0=(0.45, 0.5))),
@@ -22,7 +23,7 @@ SHOTS = [
  (7, KBP("R1", h=900, rot=-1.0)),
  ((7, "agree|couldn"), KBP("R22p1", h=900, rot=1.0)),
  # CALL 1
- (8, TCARD("CALL 1  ·  3:30 PM", "The wheelhouse of the Arthur M. Anderson", "B2")),
+ (8, TCARD("3:30 PM", "Call 1  ·  The wheelhouse of the Arthur M. Anderson", "B2")),
  (9, KB("B3", z=(1.03, 1.12))),
  ((9, "snowing"), VID("V11", at=0.0, speed=0.4)),
  (10, DOC("R3", [("fence rail down", (10, "fence|rail"))])),
@@ -52,24 +53,24 @@ SHOTS = [
  (22, VID("V12", at=2.0)),
  (23, VID("V7", at=0.5)),
  (24, VID("V10", at=12.0)),
- ((24, "comes|other"), NMAP(V_SUP, ops=[("pin", *CARI, "CARIBOU ISLAND", 0.0), ("arrow", (-90.5, 48.6), (-86.2, 47.5), "NORTHWEST WIND", 0.2)])),
+ ((24, "comes|other"), NMAP(V_SUP, ops=[("pin", *CARI, "CARIBOU ISLAND", 0.0), ("arrow", (-90.5, 48.6), (-86.2, 47.5), "", 0.2), ("label", -89.2, 48.75, "NORTHWEST WIND", 0.3, 34)])),
  (25, VID("V3", at=1.0)),
  # CALL 2
- (26, TCARD("CALL 2  ·  4:10 PM", "“My radars aren't working”", "C7")),
+ (26, TCARD("4:10 PM", "Call 2  ·  “My radars aren't working”", "C7")),
  ((26, "both|anderson"), DOC("R4", [("radars", (26, "both"))])),
  (27, KB("B4", z=(1.03, 1.12))),
  (28, VID("V9", at=4.0)),
  ((28, "whitefish"), KB("F3", crop=(0.0, 0.1, 1.0, 0.56), z=(1.03, 1.12))),
  ((28, "bay|behind"), NMAP(V_EAST, ops=[("pin", *WFP, "WHITEFISH POINT", 0.0), ("label", -84.72, 46.62, "WHITEFISH BAY", 0.2, 30)])),
  # CALL 3
- (29, TCARD("CALL 3  ·  4:39 PM", "Can anyone see the light?", "F3")),
+ (29, TCARD("4:39 PM", "Call 3  ·  Can anyone see the light?", "F3")),
  ((29, "pilot|no"), VID("V11", at=0.0, speed=0.4)),
  (30, VID("V8", at=0.5)),
  ((30, "failed|power"), KBP("F1", h=640, rot=-1.0)),
  ((30, "beacon"), DOC("R5", [("not operating", (30, "beacon"))])),
  (31, VID("V2", at=6.0)),
  # CALL 4
- (32, TCARD("CALL 4  ·  AFTER 5 PM", "The call nobody was supposed to hear", "D7")),
+ (32, TCARD("AFTER 5 PM", "Call 4  ·  The call nobody was supposed to hear", "D7")),
  (33, KB("G8", crop=(0.18, 0.0, 1.0, 0.82), z=(1.02, 1.08))),
  ((33, "light|news"), VID("V8", at=8.0)),
  (34, VID("V1", at=6.0)),
@@ -88,7 +89,7 @@ SHOTS = [
  (42, KB("B5", crop=(0.0, 0.2, 1.0, 0.58), z=(1.06, 1.16), dim=0.2)),
  (43, KB("A2", z=(1.02, 1.1), dim=0.35)),
  (44, VID("V10", at=2.0)),
- (45, DOC("R8", [("last transmission", (45, "last"))])),
+ (45, DOC("R8", [("transmission heard", (45, "last"))])),
  (46, HOST("disappointed")),
  ((46, "words|anderson"), KB("B1", crop=(0.0, 0.2, 1.0, 0.6), z=(1.03, 1.12))),
  (47, DOC("R8", [("holding our own", (47, "voice"))], zoom=1.1)),
@@ -118,7 +119,7 @@ SHOTS = [
  (60, KBP("H8", h=780, rot=1.0)),
  ((60, "seventeen|17"), NMAP(V_EAST, ops=[("pin", *WRECK, "THE WRECK", 0.0), ("pin", *WFP, "WHITEFISH POINT", 0.2)])),
  # WHY
- (61, DOC("R2", [("cannot be determined", (61, "determined"))])),
+ (61, DOC("R14", [("FITzGERALD cannot be", (61, "determined"))])),
  (62, KB("C5", crop=(0.0, 0.15, 0.77, 0.92), z=(1.08, 1.2))),
  ((62, "bow|wave"), VID("V1", at=8.0)),
  (63, KBP("R22p1", h=900, rot=1.0)),
@@ -147,8 +148,8 @@ OV = [
  (2, "seven|729", "under", "729 FEET  ·  29 MEN"),
  (3, "holding", "typecenter", "“WE ARE HOLDING OUR OWN.”"),
  (4, "none", "typecenter_red", "NONE OF THEM IS HERS"),
- (8, 0.0, "brand", None),
- (8, 0.0, "badge", "MON 10 NOV 1975  ·  3:30 PM"),
+ (9, 0.0, "brand", None),
+ (9, "seventeen|17", "badge", "MON 10 NOV 1975  ·  3:30 PM"),
  (9, "cooper|bernie", "nameplate", ("CAPTAIN BERNIE COOPER", "MASTER OF THE ARTHUR M. ANDERSON")),
  (16, "thousand|tons", "under", "26,116 TONS OF TACONITE"),
  (17, "ernest|mcsorley", "nameplate", ("CAPTAIN ERNEST McSORLEY", "MASTER OF THE EDMUND FITZGERALD")),

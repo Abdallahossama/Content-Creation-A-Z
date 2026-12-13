@@ -22,7 +22,7 @@ for _n in range(1, 31): TB[f"E{_n}"] = ILL
 def DT(rid): return TB.get(rid, "")
 '''
 LIFT = {"E14": 0.8, "E22": 0.75, "E4": 0.8}
-CAPFIX = {"Abbotabad": "Abbottabad", "Abadabad": "Abbottabad", "Abbottobad": "Abbottabad", "Bin": "bin", "Afredi": "Afridi", "Sohaib": "Sohaib", "Athar's": "Athar's", "Ather": "Athar", "Ather's": "Athar's", "neighbours": "neighbors", "neighbourhood": "neighborhood", "Shaqil": "Shakil", "1.51": "1:51", "12.35.": "12:35.", "12.39.": "12:39.", "12.58": "12:58", (5, "start"): "started", (53, "reached"): "reach", (63, "4"): "four", (66, "hut,"): "hat,", "colour": "color"}
+CAPFIX = {"Abbotabad": "Abbottabad", "Abadabad": "Abbottabad", "Abbottobad": "Abbottabad", "Bin": "bin", "Afredi": "Afridi", "Sohaib": "Sohaib", "Athar's": "Athar's", "Ather": "Athar", "Ather's": "Athar's", "neighbours": "neighbors", "neighbourhood": "neighborhood", "Shaqil": "Shakil", "1.51": "1:51", "12.35.": "12:35.", "12.39.": "12:39.", "12.58": "12:58", (63, "4"): "four", (66, "hut,"): "hat,", "colour": "color"}
 MUSIC = '''    music("Eternity.mp3", 0.0, tl(7), -18); music("Investigations.mp3", tl(7), tl(14), -21); music("SCP-x5x.mp3", tl(14), tl(22), -21)
     music("Teller of the Tales.mp3", tl(22), tl(31), -21); music("Industrial Cinematic.mp3", tl(31), tl(40), -21); music("Investigations.mp3", tl(40), tl(46), -21)
     music("Rising Tide.mp3", tl(46), tl(52), -20); music("Oppressive Gloom.mp3", tl(52), tl(55), -19); music("Thunder Dreams.mp3", tl(55), tl(61), -20)
