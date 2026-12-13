@@ -9,7 +9,7 @@ for l in re.split(r"\n## .*(?:EXCLU|Exclu|exclu|X\. )", open(R + "research/asset
     c = [x.strip() for x in l.strip().strip("|").split("|")]; u = re.findall(r"https?://[^\s|)\]>`]+", l)
     if u:                                                  # Wikimedia asks bulk users for its standard thumbnail sizes, not originals
         w = re.search(r"(\d{3,5})\s*[×x]\s*\d{3,5}", l); o = re.match(r"(https://upload\.wikimedia\.org/wikipedia/(?:commons|en))/(\w/\w\w)/([^/]+)$", u[0])
-        if w and o and not u[0].lower().endswith((".ogv", ".ogg", ".pdf", ".webm")):
+        if w and o and int(w.group(1)) > 1280 and not u[0].lower().endswith((".ogv", ".ogg", ".pdf", ".webm")):
             z = next((k for k in (3840, 1920, 1280, 960, 500) if k < int(w.group(1))), None); n = o.group(3); tif = n.lower().endswith((".tif", ".tiff"))
             if z: u[0] = f"{o.group(1)}/thumb/{o.group(2)}/{n}/{'lossy-page1-' if tif else ''}{z}px-{n}{'.jpg' if tif else ''}"
     if u: rows.append((m.group(1), u[0], re.sub(r"[^a-z0-9]+", "_", c[1].replace("*", "").lower())[:40].strip("_")))

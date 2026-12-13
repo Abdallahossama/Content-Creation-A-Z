@@ -21,7 +21,7 @@ SHOTS = [
  # 6 PM
  (8, TCARD("ABOUT 6:00 PM", "Monday, 29 October 2018  ·  a van reaches Hazelton", "D1")),
  ((8, "sun"), VID("H12", at=2.0)),
- (9, KBP("A8", crop=(0.0, 0.0, 1.0, 1.0), h=900, rot=-1.0)),
+ (9, KBP("A9", h=760, rot=-1.0)),
  ((9, "ride|chest"), VID("H12", at=14.0)),
  (10, DOC("E1p87", [("heads-up", (10, "lobby"))], zoom=1.0)),
  ((10, "hold"), VID("H9", at=5.0)),

@@ -2,7 +2,7 @@ ROOT = "D:/why habibi/_newchannel/35_bin_laden_house/"
 VO = "binladen_vo.wav"
 ENDL = 67
 SHOTS = ROOT + "shots_house.py"
-DOCS = ("D3p1",)
+DOCS = ("D3p3",)
 ENDBG = "H7"
 NAME = "TheLastHours_35_Bin_Laden_House.mp4"
 DOC = '''"""The Last Hours #35: the house in Abbottabad, read clue by clue, and the night of 1-2 May 2011. US government releases + CC photos.
@@ -14,15 +14,15 @@ CIA, WH, DOD, ILL = "CIA", "OFFICIAL WHITE HOUSE PHOTO", "U.S. DEPARTMENT OF DEF
 HM, SQ = "c. 1997-98  ·  HAMID MIR, CC BY-SA 3.0", "THE REAL HOUSE, 4 MAY 2011  ·  SAJJAD ALI QURESHI"
 TB = {"H1": SQ + ", CC BY 2.0", "H2": SQ + ", CC BY-SA 2.0", "H3": f"FROM ABOVE, 2011  ·  {CIA}", "H4": f"FROM ABOVE, 2005  ·  {CIA}", "H5": f"THE NEIGHBORHOOD  ·  {CIA}", "H6": f"OFFICIAL DIAGRAM, 2011  ·  {DOD}",
       "H7": f"SCALE MODEL  ·  {CIA}", "H8": f"SCALE MODEL  ·  {CIA}", "H9": f"THE MODEL, CIA MUSEUM  ·  {CIA}", "H11": f"SCALE MODEL FROM ABOVE  ·  {CIA}", "H12": f"SCALE MODEL  ·  {CIA}", "H13": f"A BRICK FROM THE HOUSE  ·  {CIA} MUSEUM",
-      "A2": "ABBOTTABAD, 2016  ·  WASIM 5560, CC BY-SA 4.0", "B2": f"REWARD LEAFLET, NOV 2001  ·  {DOD}", "B3": HM, "P2": f"1 MAY 2011  ·  {WH}", "P3": f"1 MAY 2011  ·  {WH}", "P7": f"NIGHT OF 1 MAY 2011  ·  {WH}", "P13": f"LEON PANETTA, 1 MAY 2011  ·  {CIA}", "P14": f"LEON PANETTA, 1 MAY 2011  ·  {CIA}", "P15": f"LEON PANETTA, 1 MAY 2011  ·  {CIA}",
+      "A2": "ABBOTTABAD, 2016  ·  WASIM 5560, CC BY-SA 4.0", "B2": f"REWARD LEAFLET, NOV 2001  ·  {DOD}", "B3": HM, "P1": f"THE SITUATION ROOM, 1 MAY 2011  ·  {WH}", "P2": f"1 MAY 2011  ·  {WH}", "P3": f"1 MAY 2011  ·  {WH}", "P7": f"NIGHT OF 1 MAY 2011  ·  {WH}", "P13": f"LEON PANETTA, 1 MAY 2011  ·  {CIA}", "P14": f"LEON PANETTA, 1 MAY 2011  ·  {CIA}", "P15": f"LEON PANETTA, 1 MAY 2011  ·  {CIA}",
       "C1": "CIA HEADQUARTERS  ·  CAROL M. HIGHSMITH / LIBRARY OF CONGRESS", "C2": f"CIA HEADQUARTERS  ·  {CIA}", "C5": "NATIONAL GEOSPATIAL-INTELLIGENCE AGENCY", "C7": "ILLUSTRATIVE  ·  U.S. SPACE FORCE PHOTO", "C9": "THE WHITE HOUSE, MAY 2011  ·  ROB YOUNG, CC BY 2.0",
       "C10": "WASHINGTON FROM SPACE, 2010  ·  NASA", "N1": "MH-47 IN AFGHANISTAN, APR 2011  ·  U.S. ARMY", "N2": "ILLUSTRATIVE  ·  U.S. MARINE CORPS PHOTO", "N3": "ILLUSTRATIVE  ·  U.S. ARMY PHOTO", "N5": "MH-60M, 2011  ·  U.S. ARMY", "N10": "TRAINING, 2012  ·  U.S. NAVY", "N11": "TRAINING, 2012  ·  U.S. NAVY",
-      "D3p1": "LETTERS FROM ABBOTTABAD  ·  COMBATING TERRORISM CENTER, WEST POINT", "V1": "1 MAY 2011  ·  THE WHITE HOUSE"}
+      "D3p3": "LETTERS FROM ABBOTTABAD  ·  COMBATING TERRORISM CENTER, WEST POINT", "V1": "1 MAY 2011  ·  THE WHITE HOUSE"}
 for _n in range(1, 31): TB[f"E{_n}"] = ILL
 def DT(rid): return TB.get(rid, "")
 '''
 LIFT = {"E14": 0.8, "E22": 0.75, "E4": 0.8}
-CAPFIX = {"Abbotabad": "Abbottabad", "Abadabad": "Abbottabad", "Abbottobad": "Abbottabad", "Bin": "bin", "Afredi": "Afridi", "Sohaib": "Sohaib", "Athar's": "Athar's", "Ather": "Athar", "Ather's": "Athar's", "neighbours": "neighbors"}
+CAPFIX = {"Abbotabad": "Abbottabad", "Abadabad": "Abbottabad", "Abbottobad": "Abbottabad", "Bin": "bin", "Afredi": "Afridi", "Sohaib": "Sohaib", "Athar's": "Athar's", "Ather": "Athar", "Ather's": "Athar's", "neighbours": "neighbors", "neighbourhood": "neighborhood", "Shaqil": "Shakil", "1.51": "1:51", "12.35.": "12:35.", "12.39.": "12:39.", "12.58": "12:58", (5, "start"): "started", (53, "reached"): "reach", (63, "4"): "four", (66, "hut,"): "hat,", "colour": "color"}
 MUSIC = '''    music("Eternity.mp3", 0.0, tl(7), -18); music("Investigations.mp3", tl(7), tl(14), -21); music("SCP-x5x.mp3", tl(14), tl(22), -21)
     music("Teller of the Tales.mp3", tl(22), tl(31), -21); music("Industrial Cinematic.mp3", tl(31), tl(40), -21); music("Investigations.mp3", tl(40), tl(46), -21)
     music("Rising Tide.mp3", tl(46), tl(52), -20); music("Oppressive Gloom.mp3", tl(52), tl(55), -19); music("Thunder Dreams.mp3", tl(55), tl(61), -20)

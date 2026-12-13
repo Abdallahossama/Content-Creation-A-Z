@@ -35,10 +35,10 @@ SHOTS = [
  (14, COUNTER([((14, "four"), "UNDER 4 HOURS")], "LEFT", "A2", size=280)),
  # THE DAY BEFORE
  (15, TCARD("THE DAY BEFORE", "Sunday, 9 November 1975  ·  Superior, Wisconsin", "C2")),
- ((15, "dock|superior"), KB("C1", z=(1.03, 1.14))),
+ ((15, "dock|superior"), KB("C1", crop=(0.03, 0.04, 0.97, 0.96), z=(1.03, 1.14))),
  (16, KB("C10", z=(1.04, 1.16))),
- ((16, "hatches|crew"), KB("C5", z=(1.03, 1.12))),
- ((16, "sixty-eight|68"), COUNTER([((16, "twenty-one|21"), "21 HATCHES"), ((16, "sixty-eight|68"), "68 CLAMPS EACH")], "CLOSED BY HAND", "C5", size=270)),
+ ((16, "hatches|crew"), KB("C5", crop=(0.0, 0.15, 0.77, 0.92), z=(1.03, 1.12))),
+ ((16, "sixty-eight|68"), COUNTER([((16, "twenty-one|21"), "21 HATCHES"), ((16, "sixty-eight|68"), "68 CLAMPS EACH")], "CLOSED BY HAND", "C4", size=270)),
  (17, KB("A2", z=(1.12, 1.24), c0=(0.35, 0.45))),
  ((17, "unquestioned|investigator"), KBP("R22p1", h=900, rot=-1.0)),
  (18, KB("A5", crop=SLIDE, z=(1.03, 1.13))),
@@ -62,7 +62,7 @@ SHOTS = [
  ((28, "whitefish"), KB("F3", crop=(0.0, 0.1, 1.0, 0.56), z=(1.03, 1.12))),
  ((28, "bay|behind"), NMAP(V_EAST, ops=[("pin", *WFP, "WHITEFISH POINT", 0.0), ("label", -84.72, 46.62, "WHITEFISH BAY", 0.2, 30)])),
  # CALL 3
- (29, TCARD("CALL 3  ·  4:39 PM", "Can anyone see the light?", "F2")),
+ (29, TCARD("CALL 3  ·  4:39 PM", "Can anyone see the light?", "F3")),
  ((29, "pilot|no"), VID("V11", at=0.0, speed=0.4)),
  (30, VID("V8", at=0.5)),
  ((30, "failed|power"), KBP("F1", h=640, rot=-1.0)),
@@ -70,7 +70,7 @@ SHOTS = [
  (31, VID("V2", at=6.0)),
  # CALL 4
  (32, TCARD("CALL 4  ·  AFTER 5 PM", "The call nobody was supposed to hear", "D7")),
- (33, KB("G8", crop=(0.0, 0.0, 0.62, 0.93), z=(1.02, 1.08))),
+ (33, KB("G8", crop=(0.18, 0.0, 1.0, 0.82), z=(1.02, 1.08))),
  ((33, "light|news"), VID("V8", at=8.0)),
  (34, VID("V1", at=6.0)),
  ((34, "allow"), DOC("R6", [("allow nobody", (34, "allow"))], zoom=1.1)),
@@ -119,7 +119,7 @@ SHOTS = [
  ((60, "seventeen|17"), NMAP(V_EAST, ops=[("pin", *WRECK, "THE WRECK", 0.0), ("pin", *WFP, "WHITEFISH POINT", 0.2)])),
  # WHY
  (61, DOC("R2", [("cannot be determined", (61, "determined"))])),
- (62, KB("C5", z=(1.08, 1.2))),
+ (62, KB("C5", crop=(0.0, 0.15, 0.77, 0.92), z=(1.08, 1.2))),
  ((62, "bow|wave"), VID("V1", at=8.0)),
  (63, KBP("R22p1", h=900, rot=1.0)),
  ((63, "covers|gave"), KB("C6", crop=(0.0, 0.3, 1.0, 0.66), z=(1.03, 1.14))),
@@ -133,7 +133,7 @@ SHOTS = [
  (67, KBP("E4", h=760, rot=-1.0)),
  # THE BELL
  (68, KB("H4", crop=BELL, z=(1.02, 1.12))),
- ((68, "whitefish"), KB("F2", z=(1.03, 1.12), c0=(0.5, 0.4))),
+ ((68, "whitefish"), KB("F2", crop=(0.1, 0.0, 0.95, 0.85), z=(1.03, 1.12), c0=(0.5, 0.4))),
  ((68, "thirty|30"), KB("F4", z=(1.03, 1.12))),
  (69, KB("B4", z=(1.04, 1.14), dim=0.1)),
  ((69, "holding"), KB("A4", z=(1.12, 1.02))),
