@@ -69,7 +69,7 @@ Hours per 1,000 impressions = what YouTube gets back for showing the video. It m
 What it says:
 - 🟢 Franklin and Alcatraz go almost **flat** after the first 15% (Alcatraz 65% → 56% by halfway). One object, one chain of evidence.
 - 🔴 Vice City and Pixar lose 35-40% of viewers in the **first 12-15 seconds**.
-- 🔴 Gaddafi convoy falls 62% → 41% between about 1:10 and 2:35, where the script goes back two months, then spends time on preparations before the strike.
+- 🔴 Gaddafi convoy falls 62% → 41% between about 1:10 and 2:35. By script length that is the end of the "two months earlier" block, the escape plan and the start of the strike, so the main event comes too late. [I]
 - 🎙️ The three best non-Saddam openings (Franklin, Alcatraz, Cooper) start **inside a real scene**, not with "Imagine you...". The weakest openings all start with "Imagine". But Saddam also starts with "Imagine" and holds 75.6%, and the weak ones are mostly home-feed traffic, so this is a lead to test, not proof. [I]
 
 ## 4. 🏆 Why the good ones worked
@@ -129,7 +129,7 @@ What it says:
 
 **Before writing (all must be yes):**
 - [ ] 👤 A name American men over 50 know at once
-- [ ] 🧲 At least 5 related videos with 500K+ views, some from the last year
+- [ ] 🧲 At least 5 related videos with 500K+ views, some from the last year (our working threshold, not a YouTube rule)
 - [ ] 🗿 One object to carry the story
 - [ ] 📁 An official file, transcript or tape we can quote
 - [ ] 🆕 An episode the big videos skip or rush

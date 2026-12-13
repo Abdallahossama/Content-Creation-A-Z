@@ -184,3 +184,11 @@ Small Wikipedia renders (~300 px) limit close-up framing; big fandom renders nee
 
 ## 27 Nov 2026: the full list
 See LEARNINGS_2026-11-27.md (thumbnails Omar recipe, Studio operations, research, voice fixes, render checks, disk).
+
+## 13 Dec 2026: deep analysis of every video (read before choosing the next topic)
+Full report: docs/the-last-hours/DEEP_ANALYSIS_2026-12-13.md
+- Suggested = 80.5% of watch time, ~5:55 per view; home feed ~1:12. Pick topics with big neighbour videos and a name Americans know.
+- The recipe alone is not enough: the Gaddafi basketball-court file copies the Saddam script shape and got 342 impressions vs 5,222.
+- Winners share ONE OBJECT that carries the film (dummy head, sheet of paper, tape), file-vs-legend lines, and clock times that add problems. Alcatraz, Franklin and Cooper also open inside a real scene.
+- Score videos by hours per 1,000 impressions (Alcatraz 18.2, Franklin 14.3, Saddam 13.0; Vice City 3.2, Roanoke 2.3).
+- Targets: CTR 4%+, 75%+ at 0:30, 50%+ halfway.
