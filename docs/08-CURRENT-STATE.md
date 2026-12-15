@@ -125,5 +125,5 @@ Build tool = `tools/last-hours/_tools/kit` (build.sh, keys.py, render.sh, sheets
 - AI label: Pixar, DreamWorks, Cartoon Network and Genghis show "AI" under the title because our upload sheets set "AI use" to Yes. YouTube Help (answer/14328491) lists cloning your own voice for voice-over as NOT needing disclosure; it requires it for real people made to say/do things, altered footage of real events, and realistic invented scenes. Files 29, 30, 31 and 33 have no such scenes on record; Pixar got 1,431 impressions in 18 h with the label. Owner OK 13 Dec: set to No on files 29, 30, 31, 33 (public) and 32 (scheduled 19 Dec). YouTube says the label alone does not limit audience.
 
 ### 15 Dec 2026
-- Owner OK: Saddam capture (File 26) goes out Sat 19 Dec 22:00. Prohibition moved to Sat 9 Jan 22:00 (saved in Studio). File 26 awaits the owner's upload and OK on thumbnail B2_FIRST_WORDS.
+- Owner OK: Saddam capture (File 26) goes out Sat 19 Dec 22:00. Prohibition moved to Sat 9 Jan 22:00 (saved in Studio). Thumbnail B2_FIRST_WORDS approved 15 Dec (no A/B test). File 26 awaits the owner's upload.
 - Why: channel impressions fell 81%. See docs/the-last-hours/DIAGNOSIS_2026-12-15.md.
