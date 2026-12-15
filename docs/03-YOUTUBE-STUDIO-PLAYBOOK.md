@@ -68,3 +68,11 @@ or the **remove-related-video X**. Always `find` fresh on each page; after any s
 - **Captions during processing:** "Without timing" uploads fail ("caption track failed to update") while YouTube is still generating auto-subtitles. Upload a **timed SRT** instead (`tools/the-bill-explained/make_srt.py` writes it from the render's word-timed caption chunks): Edit subtitles → Options → Upload file → With timing → Publish.
 - **AI-use question (new wording):** "Was AI used to ... make a real person say/do, alter real footage, realistic scene, music". Our own cloned voice + charts + real photos = **No**.
 - **A/B test:** edit page → A/B testing → Thumbnail only → the dialog's file inputs (label them by JS, then `find`) → Set test → page Save.
+
+## Batch uploads: fill in and schedule while the files still upload (15 Dec 2026)
+- The owner drags all files into one Studio tab. Never navigate, reload or close that tab until every file shows 100%. Work in a second tab.
+- A draft can be opened ("Edit draft"), filled in and scheduled while it is still uploading. It shows "Scheduled" once the upload ends. Files still "Waiting" cannot be opened yet.
+- Paid promotion: answer "No" explicitly and check it; it can stay blank.
+- **End screen, choosing one of our own videos:** "Search your videos" comes up empty. Use the right-hand box ("other channels") and type `https://youtu.be/<ID>`. Click the box twice before typing: the first text is lost. A watch URL with "?" opens the shortcuts panel.
+- **End screen with Noah's end card (two boxes at left, Noah at right):** layout "1 video, 1 playlist, 1 subscribe" -> drag Subscribe to the middle, delete the playlist, drag the video to the lower box, add a Video element for the upper box. Set every start time just after the card appears (find it with ffmpeg scene detection), never over a face.
+- **Captions without timing:** upload only after "Generating automatic subtitles" is gone (longer than 30 min after upload), otherwise it fails with "Your caption track failed to update". Set the file on the hidden file input (Upload manual > Without timing). Then open "Edit subtitles", check the text is ours and timed, and press Publish.
