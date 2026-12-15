@@ -18,5 +18,8 @@
 - Topics jump (GTA, Pixar, Mongols, cartoons), so there is no clear audience to show the next file to.
 - 0 clicks on ~100 impressions is too few to judge a thumbnail: do not repackage Cartoon Network or Goering on it.
 
-## Proposal (awaits the owner)
+## Decision (owner OK 15 Dec for 19 Dec; later dates still proposed)
 One lane for the next files: the last hours of famous hunted men. Saddam capture on Sat 19 Dec in place of Prohibition, then Bin Laden, then Saddam's last day. Prohibition, Alcatraz 1946 and the rest move later.
+
+Done 15 Dec: Prohibition (wuLplByb76E) moved from 19 Dec to Sat 9 Jan 2027, 22:00. File 26 still has to be uploaded by the owner.
+Thumbnail rule: never fade a portrait into a background photo when the fade crosses the face. Use an opaque panel (_tools/thumb26_B2.py).

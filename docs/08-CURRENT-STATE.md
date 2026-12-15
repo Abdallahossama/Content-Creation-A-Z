@@ -123,3 +123,7 @@ Build tool = `tools/last-hours/_tools/kit` (build.sh, keys.py, render.sh, sheets
 - Göring Short took off; proposed to the owner: release the long Göring file (XJYc9KLbzJ0, now 20 Dec) early. Awaiting OK. Göring Shorts 2 and 3 are set for 14 and 15 Dec.
 - 13 Dec, 23:40 Cairo (owner OK): the long Göring file XJYc9KLbzJ0 is PUBLIC (was 20 Dec). Related video set to it on all 3 Göring Shorts (xoFhkNH8cN0 live, Pi5wwPxSBS4 14 Dec, -430uUw_W7s 15 Dec). Comments posted, pinned and hearted as @TheLastHoursDocs on the long, Short 1 and Cartoon Network. Sun 20 Dec is now a free slot (Bulger proposed, not confirmed).
 - AI label: Pixar, DreamWorks, Cartoon Network and Genghis show "AI" under the title because our upload sheets set "AI use" to Yes. YouTube Help (answer/14328491) lists cloning your own voice for voice-over as NOT needing disclosure; it requires it for real people made to say/do things, altered footage of real events, and realistic invented scenes. Files 29, 30, 31 and 33 have no such scenes on record; Pixar got 1,431 impressions in 18 h with the label. Owner OK 13 Dec: set to No on files 29, 30, 31, 33 (public) and 32 (scheduled 19 Dec). YouTube says the label alone does not limit audience.
+
+### 15 Dec 2026
+- Owner OK: Saddam capture (File 26) goes out Sat 19 Dec 22:00. Prohibition moved to Sat 9 Jan 22:00 (saved in Studio). File 26 awaits the owner's upload and OK on thumbnail B2_FIRST_WORDS.
+- Why: channel impressions fell 81%. See docs/the-last-hours/DIAGNOSIS_2026-12-15.md.
