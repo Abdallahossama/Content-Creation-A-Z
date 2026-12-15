@@ -127,3 +127,5 @@ Build tool = `tools/last-hours/_tools/kit` (build.sh, keys.py, render.sh, sheets
 ### 15 Dec 2026
 - Owner OK: Saddam capture (File 26) goes out Sat 19 Dec 22:00. Prohibition moved to Sat 9 Jan 22:00 (saved in Studio). Thumbnail B2_FIRST_WORDS approved 15 Dec (no A/B test). File 26 awaits the owner's upload.
 - Why: channel impressions fell 81%. See docs/the-last-hours/DIAGNOSIS_2026-12-15.md.
+- Finished long videos NOT in Studio on 15 Dec (checked against the full Studio list): 26, 27, 34, 35, 36. All five sit in F:/LastHours_exports/UPLOAD_NOW for the owner to drag in as drafts. Also finished, not posted: DeepDive_Alcatraz_Ep1 (vertical, 2:46).
+- PROPOSED dates (await owner): 20 Dec Bin Laden, 27 Dec Saddam last day, 2 Jan Bulger, 10 Jan Alcatraz 1946 (from 27 Dec), 16 Jan Flannan (from 2 Jan), 17 Jan Fitzgerald. Unchanged: 26 Dec Indianapolis, 3 Jan Cole & Roe, 9 Jan Prohibition.
